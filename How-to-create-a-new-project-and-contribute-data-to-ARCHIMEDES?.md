@@ -14,3 +14,20 @@ There are two main steps to  create a new project,
 ℹ️Note: PI information is autopopulated based on the account information. If the information they see is incorrect, they can modify it in the "my preferences" section under their name.
 
 <kbd><img width="617" height="310" alt="image" src="https://github.com/user-attachments/assets/ed7603aa-6115-404b-ad3e-e3b57737bb08" /></kbd>
+
+* Click Submit to Create New Project 
+* Once the New Project creation is submitted, a unique Request ID will be generated for the project, and a confirmation email will be sent to you. An example email is seen below:
+
+Email text:
+Dear [Insert PI name],
+Your initial project creation request for [insert project name] has been registered. Your Request ID is: [insert request ID]. 
+Please proceed with the next steps of your project creation:
+Complete your Data Contribution Form (DCF) via the following link [insert MS Forms link to DCF]
+You will be required to indicate your Request ID (see above) at the top of this form
+Export your completed DCF as a PDF and compile supporting documentation.
+Exact supporting material required will depend on your responses to various items in the DCF – these are outlined in the form.
+Submit your completed DCF + relevant supporting materials to the ARCHIMEDES Data Access Compliance Office (DACO) via email (archimedes.daco@ottawaheart.ca)
+Once these steps have been completed, the ARCHIMEDES DACO will be in contact via email to discuss your DCF review. You will also be notified once your DCF is approved and you can return to this page to proceed with your project creation. 
+Sincerely,  the ARCHIMEDES team
+ 
+
