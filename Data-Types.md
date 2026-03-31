@@ -22,4 +22,5 @@ Data Types Guide
 
 💡 Tip: Many studies include multiple data types—select all that apply to accurately represent your study’s dataset.
 
-<kbd><img width="818" height="835" alt="image" src="https://github.com/user-attachments/assets/299ee139-1a1a-4845-ac5d-032c7e11664e" /></kbd>
+<kbd><img width="892" height="661" alt="image" src="https://github.com/user-attachments/assets/8afedd28-432b-4ccd-83c8-aa79030e5542" />
+</kbd>
