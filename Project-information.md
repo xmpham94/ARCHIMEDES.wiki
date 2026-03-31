@@ -4,4 +4,4 @@ In this section, you will be asked to provide general information about your pro
 
 The next step will ask you to provide contact details, the study protocol, institutional information, and session information.
 
-<kbd><img width="718" height="735" alt="image" src="https://github.com/user-attachments/assets/e48d1c1f-5693-4f46-a11e-8bdb87cd8ac4" />
+<kbd><img width="718" height="735" alt="image" src="https://github.com/user-attachments/assets/e48d1c1f-5693-4f46-a11e-8bdb87cd8ac4" /></kbd>
