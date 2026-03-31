@@ -1,4 +1,4 @@
-## Who is this Document for?
+## Who is this document for?
 
 This document is intended for users looking to get started with using [ARCHIMEDES](https://www.archimedesdata.ca/). It thoroughly outlines the processes of account creation, data access, data release, and data transfer. Below we briefly outline the basic structure of ARCHIMEDES., More information can be found in our [FAQ](https://www.archimedesdata.ca/frequently-asked-questions/), or you can refer to our complete Data Governance Framework.
 
