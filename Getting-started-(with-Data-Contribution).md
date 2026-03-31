@@ -1,23 +1,11 @@
 ##1. [[Establish a Data Contribution Agreement(DCA)]]
- 
-     ###1.1.[[DCA]]
 
-Principal Investigators (PIs) can contribute data to ARCHIMEDES by requesting Data Contribution Permissions. This requires their organization to enter into a Data Contribution Agreement (DCA). 
-
-This agreement is established once per organization and will provide contribution permissions to chosen PIs from that organization. The DCA defines responsibilities, permissions, and governance requirements. Your organization must enter into a DCA before you can contribute data to ARCHIMEDES. If your organization does not yet have a DCA, the ARCHIMEDES team will work with you to establish one. No account creation or data submission can occur before the DCA is agreed to. 
-
-Once your organization has a DCA (Data Contribution Agreement) in place:
-👩‍🔬 Authorized Principal Investigators (PIs)
-Your institution approves designated PIs 
-🧑‍💻 PI Account Creation
-Approved PIs can then create their accounts in the system.
-📜 Agree to Terms of Use
-Before proceeding, users must confirm that all contributed data will be handled and shared according to:
-Ethical approvals ✅
-Legal requirements ⚖️
-ARCHIMEDES governance policies 🏛️
-
-🔍 What Happens Next?
-
-📂 Once everything is completed, the ARCHIMEDES Data Access Committee Office (DACO) will review your DCF (Data Contribution Form).
-⏳ Sit back while your submission is being evaluated
+#### 1.1. [[DCA]]
+#### 1.2. [[ARCHIMEDES Data Access Committee (DAC) and its office]]
+2. Account creation
+2.1. How to create an account in ARCHIMEDES as a Primary Investigator
+2.2. Getting access to ARCHIMEDES as a non-PI user
+3. How to create a new project and contribute data to ARCHIMEDES?
+3.1. Step 1: How to submit a Data Contribution Form?
+3.2. Step 2: How to create a new project in ARCHIMEDES?
+   
