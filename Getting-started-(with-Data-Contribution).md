@@ -1,6 +1,6 @@
 1.[[Establish a Data Contribution Agreement(DCA)]]
  
-     ###1.1 [[DCA]]
+     ###1.1.[[DCA]]
 
 Principal Investigators (PIs) can contribute data to ARCHIMEDES by requesting Data Contribution Permissions. This requires their organization to enter into a Data Contribution Agreement (DCA). 
 
