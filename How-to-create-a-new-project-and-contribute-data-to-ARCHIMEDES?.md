@@ -49,3 +49,6 @@ For your reference, a non-fillable version of the form is also attached below.
 
 <kbd> <img width="714" height="759" alt="image" src="https://github.com/user-attachments/assets/f434d0fc-952e-4b42-b6ff-c8fc03f89c1e" /></kbd>
 
+ * Approval status will be updated on a timely matter 
+
+<kbd><img width="714" height="759" alt="image" src="https://github.com/user-attachments/assets/be26b61f-43f3-42cf-b5f8-e4636d2bf093" />/<kbd>
