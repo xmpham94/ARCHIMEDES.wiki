@@ -49,5 +49,5 @@ For your reference, a non-fillable version of the form is also attached below.
 
 * You can click on the status to review details of the project approval status
 
-<kbd> <img width="786" height="819" alt="image" src="https://github.com/user-attachments/assets/f434d0fc-952e-4b42-b6ff-c8fc03f89c1e" /></kbd>
+<kbd> <img width="686" height="719" alt="image" src="https://github.com/user-attachments/assets/f434d0fc-952e-4b42-b6ff-c8fc03f89c1e" /></kbd>
 
