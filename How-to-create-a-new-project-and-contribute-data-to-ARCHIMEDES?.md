@@ -19,15 +19,16 @@ There are two main steps to  create a new project,
 * Once the New Project creation is submitted, a unique Request ID will be generated for the project, and a confirmation email will be sent to you. An example email is seen below:
 
 Email text:
-Dear [Insert PI name],
-Your initial project creation request for [insert project name] has been registered. Your Request ID is: [insert request ID]. 
-Please proceed with the next steps of your project creation:
-Complete your Data Contribution Form (DCF) via the following link [insert MS Forms link to DCF]
-You will be required to indicate your Request ID (see above) at the top of this form
-Export your completed DCF as a PDF and compile supporting documentation.
-Exact supporting material required will depend on your responses to various items in the DCF – these are outlined in the form.
-Submit your completed DCF + relevant supporting materials to the ARCHIMEDES Data Access Compliance Office (DACO) via email (archimedes.daco@ottawaheart.ca)
-Once these steps have been completed, the ARCHIMEDES DACO will be in contact via email to discuss your DCF review. You will also be notified once your DCF is approved and you can return to this page to proceed with your project creation. 
-Sincerely,  the ARCHIMEDES team
+
+_Dear [Insert PI name],_
+_Your initial project creation request for [insert project name] has been registered. Your Request ID is: [insert request ID]. _
+_Please proceed with the next steps of your project creation:_
+_Complete your Data Contribution Form (DCF) via the following link [insert MS Forms link to DCF]_
+_You will be required to indicate your Request ID (see above) at the top of this form_
+_Export your completed DCF as a PDF and compile supporting documentation._
+_Exact supporting material required will depend on your responses to various items in the DCF – these are outlined in the form._
+_Submit your completed DCF + relevant supporting materials to the ARCHIMEDES Data Access Compliance Office (DACO) via email (archimedes.daco@ottawaheart.ca)_
+_Once these steps have been completed, the ARCHIMEDES DACO will be in contact via email to discuss your DCF review. You will also be notified once your DCF is approved and you can return to this page to proceed with your project creation. _
+_Sincerely,  the ARCHIMEDES team_
  
 
