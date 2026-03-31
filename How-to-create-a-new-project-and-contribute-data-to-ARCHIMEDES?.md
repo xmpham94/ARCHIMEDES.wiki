@@ -15,6 +15,12 @@ There are two main steps to  create a new project,
 
 <kbd><img width="617" height="310" alt="image" src="https://github.com/user-attachments/assets/ed7603aa-6115-404b-ad3e-e3b57737bb08" /></kbd>
 
+* You can click on the status to review details of the project approval status
+
+<kbd> <img width="786" height="819" alt="image" src="https://github.com/user-attachments/assets/f434d0fc-952e-4b42-b6ff-c8fc03f89c1e" /></kbd>
+
+
+
 * Click Submit to Create New Project 
 * Once the New Project creation is submitted, a unique Request ID will be generated for the project, and a confirmation email will be sent to you. An example email is seen below:
 
