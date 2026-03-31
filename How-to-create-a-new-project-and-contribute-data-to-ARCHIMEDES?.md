@@ -13,4 +13,4 @@ There are two main steps to  create a new project,
 
 ℹ️Note: PI information is autopopulated based on the account information. If the information they see is incorrect, they can modify it in the "my preferences" section under their name.
 
-<kbd><img width="817" height="410" alt="image" src="https://github.com/user-attachments/assets/ed7603aa-6115-404b-ad3e-e3b57737bb08" /></kbd>
+<kbd><img width="617" height="210" alt="image" src="https://github.com/user-attachments/assets/ed7603aa-6115-404b-ad3e-e3b57737bb08" /></kbd>
