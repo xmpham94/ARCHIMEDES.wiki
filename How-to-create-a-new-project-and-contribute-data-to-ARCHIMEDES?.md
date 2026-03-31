@@ -31,5 +31,5 @@ _Submit your completed DCF + relevant supporting materials to the ARCHIMEDES Dat
 _Once these steps have been completed, the ARCHIMEDES DACO will be in contact via email to discuss your DCF review. You will also be notified once your DCF is approved and you can return to this page to proceed with your project creation. _
 _Sincerely,  the ARCHIMEDES team_
  
-<kbd><img width="814" height="859" alt="image" src="https://github.com/user-attachments/assets/7db39aee-1f8d-45eb-bd63-373a0eb15c90" /></kbd>
+<kbd><img width="714" height="759" alt="image" src="https://github.com/user-attachments/assets/7db39aee-1f8d-45eb-bd63-373a0eb15c90" /></kbd>
 
