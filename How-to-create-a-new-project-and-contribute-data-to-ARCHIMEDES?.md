@@ -39,5 +39,5 @@ For your reference, a non-fillable version of the form is also attached below.
 * This  New Project creation will be pending until the DACO uploads the approved DCF
 * From the dashboard, you can access the status of your project request under Data Requests
 
-<kbd><img width="1427" height="942" alt="image" src="https://github.com/user-attachments/assets/1f623f29-5792-4d18-bf55-a26c84c829bc" /></kbd>
+<kbd><img width="900" height="556" alt="image" src="https://github.com/user-attachments/assets/1f623f29-5792-4d18-bf55-a26c84c829bc" /></kbd>
 
