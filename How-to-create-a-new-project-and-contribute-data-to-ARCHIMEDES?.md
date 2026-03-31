@@ -33,3 +33,11 @@ _Sincerely,  the ARCHIMEDES team_
  
 <kbd><img width="714" height="759" alt="image" src="https://github.com/user-attachments/assets/7db39aee-1f8d-45eb-bd63-373a0eb15c90" /></kbd>
 
+* Complete the Data Contribution Form (DCF) available on the provided MS form link
+For your reference, a non-fillable version of the form is also attached below.
+* Send The DCF (pdf format) with the requested supporting material to the Data Access Committee Office (DACO) @ [archimedes.daco@ottawaheart.ca](mailto:archimedes.daco@ottawaheart.ca)
+* This  New Project creation will be pending until the DACO uploads the approved DCF
+* From the dashboard, you can access the status of your project request under Data Requests
+
+<kbd><img width="1427" height="942" alt="image" src="https://github.com/user-attachments/assets/1f623f29-5792-4d18-bf55-a26c84c829bc" /></kbd>
+
