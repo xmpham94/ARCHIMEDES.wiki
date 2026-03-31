@@ -9,6 +9,20 @@ The schematic below outlines the overall structure and technical capabilities of
 
 ## Quick navigation
 
-This wiki has seven main sections
+This wiki has seven main sections:
+
+* [[Getting started (with Data Contribution)]]
+
+* [[Navigating the ARCHIMEDES Data Portal]]
+
+* [[Transferring data to ARCHIMEDES]]
+
+* [[Data curation]]
+
+* [[Data release]]
+
+* [[How to search for data in ARCHIMEDES]]
+
+* [[ARCHIMEDES processing tools]]
 
 
