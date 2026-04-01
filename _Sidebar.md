@@ -1,16 +1,16 @@
 
 ## Table of Contents
 
-[[Getting started (with Data Contribution)]]
+#### 1. [[Getting started (with Data Contribution)]]
 
-[[Navigating the ARCHIMEDES Data Portal]]
+#### 2. [[Navigating the ARCHIMEDES Data Portal]]
 
-[[Transferring data to ARCHIMEDES]]
+#### 3. [[Transferring data to ARCHIMEDES]]
 
-[[Data curation]]
+#### 4. [[Data curation]]
 
-[[Data release]]
+#### 5. [[Data release]]
 
-[[How to search for data in ARCHIMEDES]]
+#### 6. [[How to search for data in ARCHIMEDES]]
 
-[[ARCHIMEDES processing tools]]
+#### 7. [[ARCHIMEDES processing tools]]
