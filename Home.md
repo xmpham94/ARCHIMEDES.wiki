@@ -13,22 +13,25 @@ The schematic below outlines the overall structure and technical capabilities of
 
 ## Table of Contents
 
-####  [[Getting started (with Data Contribution)]]
-  1. [[Establish a Data Contribution Agreement (DCA)]]
+  1. 
       1.1. [[DCA]] 
       1.2. [[ARCHIMEDES Data Access Committee (DAC) and its office]]
    2. [[Account creation]] 
 
-* [[Navigating the ARCHIMEDES Data Portal]]
+#### 1. [[Getting started (with Data Contribution)]]
+  1. [[Establish a Data Contribution Agreement (DCA)]]
+ 1.1 [[DCA]]
+ 1.2 [[ARCHIMEDES Data Access Committee (DAC) and its office]] 
+  2. [[Account creation]] 
+ 
+#### 2. [[Navigating the ARCHIMEDES Data Portal]]
 
-* [[Transferring data to ARCHIMEDES]]
+#### 3. [[Transferring data to ARCHIMEDES]]
 
-* [[Data curation]]
+#### 4. [[Data curation]]
 
-* [[Data release]]
+#### 5. [[Data release]]
 
-* [[How to search for data in ARCHIMEDES]]
+#### 6. [[How to search for data in ARCHIMEDES]]
 
-* [[ARCHIMEDES processing tools]]
-
-
+#### 7. [[ARCHIMEDES processing tools]]
