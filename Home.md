@@ -34,5 +34,7 @@ The schematic below outlines the overall structure and technical capabilities of
 #### 5. [[Data release]]
 
 #### 6. [[How to search for data in ARCHIMEDES]]
+  1. [[The Advanced Data Explorer process (TBD)]]
 
 #### 7. [[ARCHIMEDES processing tools]]
+  1. [[How to process data in ARCHIMEDES]]
