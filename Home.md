@@ -29,11 +29,11 @@ The schematic below outlines the overall structure and technical capabilities of
 
 ---
 
-➡️ **3. Transferring data to ARCHIMEDES**  
-↳ 3.1. Small Datasets 🟢  
-↳ 3.2. Large Datasets 🔵  
-↳ 3.3. Custom / Assisted Transfer 🛠️  
-↳ 3.4. Example Workflows 💡
+➡️ **3. [[Transferring data to ARCHIMEDES]]**  
+↳ **3.1.** [[Small Datasets]] 🟢  
+↳ **3.2.** [[ Large Datasets]] 🔵  
+↳ **3.3.** [[Custom / Assisted Transfer]] 🛠️  
+↳ **3.4.** [[Example Workflows]] 💡
 
 ---
 
