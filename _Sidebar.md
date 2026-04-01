@@ -1,6 +1,4 @@
 
-[[Introduction]]
-
 [[Getting started (with Data Contribution)]]
 
 [[Navigating the ARCHIMEDES Data Portal]]
