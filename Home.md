@@ -18,7 +18,7 @@ The schematic below outlines the overall structure and technical capabilities of
 ➡️ **1. [[Getting started (with Data Contribution)]]**  
 ↳ **1.1.** [[Establish a Data Contribution Agreement (DCA)]]  
 ↳ **1.2.** [[Account creation]]  
-↳ **1.3.** [[How to create a new project and contribute data]]  
+↳ **1.3.** [[How to create a new project and contribute data to ARCHIMEDES]]  
 
 ---
 
