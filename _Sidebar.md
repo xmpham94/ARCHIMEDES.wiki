@@ -32,7 +32,7 @@
 
 ---
 
-➡️ **6. [[How to search for data in ARCHIMEDES]]**  
+➡️ **6. [[How to search for data in ARCHIMEDES]]🔍**  
 ↳ **6.1.** [[The Advanced Data Explorer process (TBD)]]  
 
 ---
