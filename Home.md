@@ -1,4 +1,4 @@
-# **Welcome to **
+# **Welcome to**
 
 <kbd><img width="905" height="221" alt="image (23) (1)" src="https://github.com/user-attachments/assets/16d7d2e9-9ba6-4055-a781-dd24ed2f80c2" />
 </kbd>
