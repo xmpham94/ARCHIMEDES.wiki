@@ -22,10 +22,10 @@ The schematic below outlines the overall structure and technical capabilities of
 ---
 
 ➡️ **2. [[Navigating the ARCHIMEDES Data Portal]]**  
-↳ **2.1.** [[Dashboard]] 📊 
-↳ **2.2.** [[Navigation path]] 🧭   
-↳ **2.3.** [[Help Text]] ❓    
-↳ **2.4.** [[Data Tables]] 📋  
+↳ **2.1.** Dashboard 📊  
+↳ **2.2.** Navigation path 🧭  
+↳ **2.3.** Help Text ❓  
+↳ **2.4.** Data Tables 📋  
 
 ---
 
