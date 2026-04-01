@@ -12,16 +12,10 @@ ARCHIMEDES (Advanced Research Collaboration for Health Integration, Medical Expl
 The schematic below outlines the overall structure and technical capabilities of ARCHIMEDES. Many different data types can be ingested into the platform. Once ingested, the data can be harmonized and federated through the data management platform. In addition, users have access to many different tools to aid with their analytical needs. This includes tools for data processing, biostatistical analyses, visualization, and more.
 
 ## Table of Contents
-
-  1. 
-      1.1. [[DCA]] 
-      1.2. [[ARCHIMEDES Data Access Committee (DAC) and its office]]
-   2. [[Account creation]] 
-
 #### 1. [[Getting started (with Data Contribution)]]
   1. [[Establish a Data Contribution Agreement (DCA)]]
- 1.1 [[DCA]]
- 1.2 [[ARCHIMEDES Data Access Committee (DAC) and its office]] 
+##### 1.1 [[DCA]]
+##### 1.2 [[ARCHIMEDES Data Access Committee (DAC) and its office]] 
   2. [[Account creation]] 
  
 #### 2. [[Navigating the ARCHIMEDES Data Portal]]
