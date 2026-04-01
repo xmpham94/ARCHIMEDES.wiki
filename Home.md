@@ -50,7 +50,7 @@ The schematic below outlines the overall structure and technical capabilities of
 
 ---
 
-➡️ **7. [[ARCHIMEDES processing tools]]**  
+➡️ **7. [[ARCHIMEDES processing tools]]⚙️**  
 ↳ **7.1.** [[How to process data in ARCHIMEDES]]
 
 
