@@ -18,6 +18,9 @@ The schematic below outlines the overall structure and technical capabilities of
  
 #### 2. [[Navigating the ARCHIMEDES Data Portal]]
 
+
+
+
 #### 3. [[Transferring data to ARCHIMEDES]]
 
 #### 4. [[Data curation]]
