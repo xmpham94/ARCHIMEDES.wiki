@@ -1,4 +1,4 @@
-In this section, we’ll walk you through the main features and show you how to navigate the ARCHIMEDES Data portal.
+In this section, we’ll walk you through how to navigate the ARCHIMEDES Data portal through the following features:
 
 ➡️ **1. [[Dashboard]]**
 
