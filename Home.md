@@ -18,11 +18,19 @@ The schematic below outlines the overall structure and technical capabilities of
   3. [[How to create a new project and contribute data to ARCHIMEDES?]]
 
 #### 2. [[Navigating the ARCHIMEDES Data Portal]]
-
-
-
+  1. [[Dashboard]]
+  2. [[Navigation path]]
+  3. [[Help Text]]
+  4. [[Data Tables]]
 
 #### 3. [[Transferring data to ARCHIMEDES]]
+
+  1. 🟢 [[Small Datasets]]
+  2. 🔵 [[Large Datasets]]
+  3. 🛠️ [[Custom / Assisted Transfer]]
+  4. 💡 [[Example Workflows]]
+4.1. Cardio-Neuro-Mind Data Platform (CNMDP) example
+4.2 University of Ottawa Heart Institute (UOHI) example
 
 #### 4. [[Data curation]]
 
