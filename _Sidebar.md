@@ -1,8 +1,5 @@
 
 ## Table of Contents
-
-
-## Table of Contents
 #### 1. [[Getting started (with Data Contribution)]]
   1. [[Establish a Data Contribution Agreement (DCA)]]
   2. [[Account creation]] 
