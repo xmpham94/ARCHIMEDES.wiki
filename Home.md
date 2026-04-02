@@ -30,15 +30,15 @@ Figure 1. Schematic outlining ARCHIMEDES technical structure
 ➡️ **2. [[Navigating the ARCHIMEDES Data Portal]]**  
 ↳ **2.1.** [[Dashboard 📊]]
 ↳ **2.2.** [[Navigation path 🧭]]  
-↳ **2.3.** [[Help Text ❓]] 
+↳ **2.3.** [[Help Text ❓]]   
 ↳ **2.4.** [[Data Tables 📋]]
 
 ---
 
 ➡️ **3. [[Transferring data to ARCHIMEDES]]**  
 ↳ **3.1.** [[Small Datasets 🟢]]  
-↳ **3.2.** [[Large Datasets 🔵]] 
-↳ **3.3.** [[Custom Assisted Transfer 🛠️]]    
+↳ **3.2.** [[Large Datasets 🔵]]   
+↳ **3.3.** [[Custom Assisted Transfer 🛠️]]      
 ↳ **3.4.** [[Example Workflows 💡]] 
 
 ---
