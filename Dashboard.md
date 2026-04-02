@@ -28,6 +28,6 @@ From the dashboard you can easily view:
 
 *  🎯 Filter the Data
 Some dashboard sections provide filters to refine the information displayed:
-* * 📁 Project filter – select a specific project
-* * 📂 Subproject filter – narrow results to a subproject
-* * 📍 Site filter – view data for selected sites only
+** 📁 Project filter – select a specific project
+** 📂 Subproject filter – narrow results to a subproject
+** 📍 Site filter – view data for selected sites only
