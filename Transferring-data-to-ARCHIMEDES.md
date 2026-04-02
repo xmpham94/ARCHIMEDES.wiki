@@ -14,7 +14,7 @@ The sections below describe each of these transfer methods in more detail and pr
 
 ---
  
-➡️ **3.3. [[Custom/Assisted Transfer]]🛠️**
+➡️ **3.3. [[Custom/Assisted Transfer]] 🛠️**
 
 ---
 
