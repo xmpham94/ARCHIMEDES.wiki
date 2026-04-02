@@ -10,10 +10,10 @@ Your dashboard is the first thing you see whenever logging into ARCHIMEDES. What
 
 From the dashboard you can easily view:
 
-* 📁 My Projects : the project(s) you are affiliated with will be listed there
-* 📚 Data Requests and Project creation
-* ✅ My tasks – View items assigned to you (data entry conflicts, issues, incomplete forms, etc.) 
-* 📈 Study Progression: A timeline of scans collected by each study site, or a timeline of participant recruitment per site. Zoom in on the chart to view detailed data points.
+* 📁 **My Projects** – the project(s) you are affiliated with will be listed there.
+* 📚 **Data Requests and Project creation** – Access your submitted data requests or start a new project.
+* ✅ **My tasks** – View items assigned to you (data entry conflicts, issues, incomplete forms, etc.) 
+* 📈 **Study Progression** – A timeline of scans collected by each study site, or a timeline of participant recruitment per site. Zoom in on the chart to view detailed data points.
 
 `tbd`
 `🔎 Navigate the Graph`
