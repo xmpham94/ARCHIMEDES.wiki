@@ -38,4 +38,4 @@
 ---
 
 ➡️ **7. [[ARCHIMEDES processing tools]] ⚙️**  
-↳ **7.1.** [[How to process data in ARCHIMEDES]]
+↳ **7.1.** [[ 🛠️ How to process data in ARCHIMEDES]]
