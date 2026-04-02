@@ -10,5 +10,5 @@ Every page in ARCHIMEDES includes a Help panel that explains the current section
 ➡️ 📝 Detailed instructions – guidance on how to use the page  
 ➡️ 📋 Step-by-step actions – instructions for completing tasks
 
-❌ **Close the Help Panel**
+❌ **Close the Help Panel**  
 ➡️  Click Close to hide the Help panel when you are finished.
