@@ -30,7 +30,7 @@ You can easily sort the data displayed in the table.
 ➡️ If the table contains many results, you can change how many rows appear per page.  
 ➡️ Use the rows-per-page drop-down menu to increase or decrease the number of displayed rows.  
 
-⬇️ **Download Table Data**
+⬇️ **Download Table Data**  
 Most tables include a Download Table as CSV option.  
 ➡️ Click this button to export the table data as a .csv file, which can be opened in spreadsheet software.
 
