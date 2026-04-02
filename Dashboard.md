@@ -10,23 +10,24 @@ Your dashboard is the first thing you see whenever logging into ARCHIMEDES. What
 
 From the dashboard you can easily view:
 
-* 📁 My Projects : the project(s) you are affiliated with will be listed there
-* 📚 Data Requests and Project creation
-* ✅ My tasks – View items assigned to you (data entry conflicts, issues, incomplete forms, etc.) 
-* 📈 Study Progression: A timeline of scans collected by each study site, or a timeline of participant recruitment per site. Zoom in on the chart to view detailed data points.
-* 🔎 Navigate the Graph
+📁 My Projects : the project(s) you are affiliated with will be listed there
+📚 Data Requests and Project creation
+✅ My tasks – View items assigned to you (data entry conflicts, issues, incomplete forms, etc.) 
+📈 Study Progression: A timeline of scans collected by each study site, or a timeline of participant recruitment per site. Zoom in on the chart to view detailed data points.
+🔎 Navigate the Graph
 Zoom and move within the graph by clicking and dragging with your mouse.
 Adjust the view until you see the time range or data you need.
 
-* 📊 Change the Graph View
-Use the Views drop-down menu to switch between:
-* 📈 View scans per site – see the number of scans collected at each site
-* 👥 View recruitment per site – monitor participant recruitment by site
-* 🏥 Show or Hide Sites
-Click on site names below the graph to toggle them on or off. This allows you to focus on specific sites.
+`tbd`
+`📊 Change the Graph View`
+`Use the Views drop-down menu to switch between:`
+`> 📈 View scans per site – see the number of scans collected at each site`
+`> 👥 View recruitment per site – monitor participant recruitment by site`
+`> 🏥 Show or Hide Sites`
+`Click on site names below the graph to toggle them on or off. This allows you to focus on specific sites.`
 
-* 🎯 Filter the Data
+ 🎯 Filter the Data
 Some dashboard sections provide filters to refine the information displayed:
-* * 📁 Project filter – select a specific project
-* * 📂 Subproject filter – narrow results to a subproject
-* * 📍 Site filter – view data for selected sites only
+> 📁 Project filter – select a specific project
+> 📂 Subproject filter – narrow results to a subproject
+> 📍 Site filter – view data for selected sites only
