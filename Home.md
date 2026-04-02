@@ -57,6 +57,6 @@ Figure 1. Schematic outlining ARCHIMEDES technical structure
 ---
 
 ➡️ **7. [[ARCHIMEDES processing tools]] ⚙️**  
-↳ **7.1.** [[How to process data in ARCHIMEDES]]
+↳ **7.1.** [[🛠️ How to process data in ARCHIMEDES]]
 
 
