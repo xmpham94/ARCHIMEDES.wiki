@@ -3,10 +3,10 @@ Many sections in ARCHIMEDES retrieve information from the database and display i
 <kbd> <img width="940" height="460" alt="image" src="https://github.com/user-attachments/assets/eec58f97-2687-42ab-9d4c-8458ea2c5cac" /><kbd/>
 
 🔎 **Filter Your Data**
-➡️  Use the Selection Filter section to narrow down the data displayed in the table.````
-➡️  Enter values in one or more filter fields to refine results.````
-➡️  As you type, the system automatically suggests matching data.````
-➡️  Click Clear Filters at any time to reset all filters.````
+➡️  Use the Selection Filter section to narrow down the data displayed in the table.  
+➡️  Enter values in one or more filter fields to refine results.  
+➡️  As you type, the system automatically suggests matching data.  
+➡️  Click Clear Filters at any time to reset all filters.  
 
 ⚠️ : When selecting multiple filter values, the system uses AND logic, not OR.
 
