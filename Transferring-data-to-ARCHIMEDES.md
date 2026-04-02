@@ -12,7 +12,7 @@ The sections below describe each of these transfer methods in more detail and pr
 
 ---
 
-➡️ **3.2. [[Large Datasets]] 🔵**  
+➡️ **3.2. [[Large Datasets]] 🔵**    
 ↳ **3.2.1.** 📦 [[Data preparation]] 
 ↳ **3.2.2.** 🚀 [[How to use ARCHIMEDES to transfer large datasets]]
 
@@ -22,6 +22,6 @@ The sections below describe each of these transfer methods in more detail and pr
 
 ---
 
-➡️ **3.4. [[Example Workflows]] 💡**
+➡️ **3.4. [[Example Workflows]] 💡**  
 ↳ **3.4.1.** ❤️ [[Cardio-Neuro-Mind Data Platform (CNMDP) example]]
 ↳ **3.4.2.** 🏥 [[University of Ottawa Heart Institute (UOHI) example]]
