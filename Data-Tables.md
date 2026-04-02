@@ -31,7 +31,7 @@ You can easily sort the data displayed in the table.
 ➡️ Use the rows-per-page drop-down menu to increase or decrease the number of displayed rows.  
 
 ⬇️ **Download Table Data**  
-Most tables include a Download Table as CSV option.  
+Most tables include a _Download Table as CSV_ option.  
 ➡️ Click this button to export the table data as a .csv file, which can be opened in spreadsheet software.
 
 
