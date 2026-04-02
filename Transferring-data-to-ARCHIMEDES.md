@@ -3,6 +3,9 @@ Depending on your project, data can be transferred in several ways, including se
 The sections below describe each of these transfer methods in more detail and provide examples to help you choose the option that best fits your project.
 
 ➡️ **3.1.** [[Small Datasets]] 🟢  
+
 ➡️ **3.2.** [[Large Datasets]] 🔵  
+
 ➡️ **3.3.** [[Custom/Assisted Transfer]] 🛠️  
+
 ➡️ **3.4.** [[Example Workflows]] 💡
