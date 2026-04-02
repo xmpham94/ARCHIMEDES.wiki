@@ -21,13 +21,13 @@ Adjust the view until you see the time range or data you need.
 `tbd`
 `📊 Change the Graph View`
 `Use the Views drop-down menu to switch between:`
-`> 📈 View scans per site – see the number of scans collected at each site`
-`> 👥 View recruitment per site – monitor participant recruitment by site`
-`> 🏥 Show or Hide Sites`
+`📈 View scans per site – see the number of scans collected at each site`
+`👥 View recruitment per site – monitor participant recruitment by site`
+`🏥 Show or Hide Sites`
 `Click on site names below the graph to toggle them on or off. This allows you to focus on specific sites.`
 
  🎯 Filter the Data
 Some dashboard sections provide filters to refine the information displayed:
-> 📁 Project filter – select a specific project
-> 📂 Subproject filter – narrow results to a subproject
-> 📍 Site filter – view data for selected sites only
+📁 Project filter – select a specific project
+📂 Subproject filter – narrow results to a subproject
+📍 Site filter – view data for selected sites only
