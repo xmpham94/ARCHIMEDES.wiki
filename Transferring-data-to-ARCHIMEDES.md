@@ -3,14 +3,14 @@ Depending on your project, data can be transferred in several ways, including se
 The sections below describe each of these transfer methods in more detail and provide examples to help you choose the option that best fits your project.
 
 ➡️ **3.1. [[Small Datasets 🟢]]**  
-↳ **3.1.1.** 🖼️ [[Image uploader]]  
-↳ **3.1.2.** 🛠️ [[Instrument Manager]]  
+↳ **3.1.1.** [[🖼️ Image uploader]]  
+↳ **3.1.2.** [[🛠️Instrument Manager]]  
 
 ---
 
 ➡️ **3.2. [[Large Datasets 🔵]]**    
-↳ **3.2.1.** 📦 [[Data preparation]]  
-↳ **3.2.2.** 🚀 [[How to use ARCHIMEDES to transfer large datasets]]
+↳ **3.2.1.** [[📦Data preparation]]  
+↳ **3.2.2.** [[ 🚀How to use ARCHIMEDES to transfer large datasets]]
 
 ---
  
