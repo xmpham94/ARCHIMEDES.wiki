@@ -26,7 +26,7 @@ You can easily sort the data displayed in the table.
 ** Ascending order  
 ** Descending order  
 
-📄 **Adjust the Number of Rows**
+📄 **Adjust the Number of Rows**  
 ➡️ If the table contains many results, you can change how many rows appear per page.  
 ➡️ Use the rows-per-page drop-down menu to increase or decrease the number of displayed rows.  
 
