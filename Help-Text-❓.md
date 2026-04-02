@@ -5,10 +5,10 @@ Every page in ARCHIMEDES includes a Help panel that explains the current section
 ❓ Open the Help Panel  
 ➡️ Click the question mark icon (?) in the top-right corner of the page. The Help text panel will appear with instructions for that page.
 
- 📖 The Help panel provides:
-➡️ 🧩 section overview – a brief explanation of the current section
-➡️ 📝 Detailed instructions – guidance on how to use the page
+📖 The Help panel provides:  
+➡️ 🧩 section overview – a brief explanation of the current section  
+➡️ 📝 Detailed instructions – guidance on how to use the page  
 ➡️ 📋 Step-by-step actions – instructions for completing tasks
 
- ❌ Close the Help Panel
+❌ Close the Help Panel
 ➡️  Click Close to hide the Help panel when you are finished.
