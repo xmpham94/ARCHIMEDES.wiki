@@ -6,10 +6,6 @@ The sections below describe each of these transfer methods in more detail and pr
 ↳ **3.1.1.** 🖼️ [[Image uploader]]  
 ↳ **3.1.2.** 🛠️ [[Instrument Manager]]  
 
-➡️ **3.1. [[Small Datasets]] 🟢**  
-↳ **3.1.1.** 🖼️ [[Image uploader]]    
-↳ **3.1.2.** 🛠️ [[Instrument Manager]]  
-
 ---
 
 ➡️ **3.2. [[Large Datasets]] 🔵**    
