@@ -7,9 +7,9 @@ Click the question mark icon (?) in the top-right corner of the page. The Help t
 
  📖 What the Help Panel Includes
 The Help panel provides:
-*  🧩 section overview – a brief explanation of the current section
-*  📝 Detailed instructions – guidance on how to use the page
-*  📋 Step-by-step actions – instructions for completing tasks
+-  🧩 section overview – a brief explanation of the current section
+-  📝 Detailed instructions – guidance on how to use the page
+-  📋 Step-by-step actions – instructions for completing tasks
 
 * ❌ Close the Help Panel
 Click Close to hide the Help panel when you are finished.
