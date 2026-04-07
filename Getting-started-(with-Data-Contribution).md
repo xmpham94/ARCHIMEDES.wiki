@@ -12,6 +12,6 @@
 ---
 
 #### ➡️ 3. [[How to create a new project and contribute data to ARCHIMEDES?]]
-↳ **3.1.** [[How to submit a Data Contribution Form?]]  
-↳ **3.2.** [[How to create a new project in ARCHIMEDES?]]
+↳ **3.1.** [[How to submit a Data Contribution Form 📝?]]  
+↳ **3.2.** [[How to create a new project in ARCHIMEDES ➕?]]
    
