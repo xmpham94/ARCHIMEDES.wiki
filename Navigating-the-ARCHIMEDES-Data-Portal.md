@@ -4,6 +4,6 @@ In this section, we’ll walk you through how to navigate the ARCHIMEDES Data po
 
 #### ➡️ 2. [[Navigation path 🧭]]  
 
-#### ➡️ 3. [[Help Text  ❓]]  
+#### ➡️ 3. [[Help Text ❓]]  
 
 #### ➡️ 4. [[Data Tables 📋]]  
