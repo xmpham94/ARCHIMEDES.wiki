@@ -17,8 +17,8 @@ Some studies collect multiple types of data. To create your project accurately, 
   - Data collected over time via devices or sensors
   - Examples: heart rate, sleep patterns, activity tracking from smartwatches or wearable sensors
 * [[📏 Other Measurements]]
- - Additional clinical or physiological data not included above
- - Examples: vital signs (blood pressure, temperature), lab results, height, weight
+  - Additional clinical or physiological data not included above
+  - Examples: vital signs (blood pressure, temperature), lab results, height, weight
 
 💡 Tip: Many studies include multiple data types—select all that apply to accurately represent your study’s dataset.
 
