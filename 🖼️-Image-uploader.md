@@ -19,9 +19,9 @@ To access this feature, from the dashboard, go to _Imaging_  and select _Image U
 * View all previously uploaded files.
 * Use the Selection Filter 🔍 to search or narrow down by name, date, or other criteria.
 
-3️⃣ View Pipeline Output
+3️⃣ **View Pipeline Output**
 * Click on any row in the data table.
 * The results for that upload will appear in the Log Viewer 📝 (top-right of the screen).
 
-4️⃣ Toggle Between Views
-Use the drop-down menu in the Log Viewer to switch between:
+4️⃣ **Toggle Between Views**
+Use the drop-down menu in the Log Viewer to switch between
