@@ -11,8 +11,6 @@ Before proceeding, users must confirm that all contributed data will be handled 
   * Legal requirements ⚖️
   * ARCHIMEDES governance policies 🏛️
 
-🔍 What Happens Next?
-
-📂 Once everything is completed, the ARCHIMEDES Data Access Committee Office (DACO) will review your DCF (Data Contribution Form).
-
-⏳ Sit back while your submission is being evaluated
+➡️ What Happens Next? 🔍
+* 📂 Once everything is completed, the ARCHIMEDES Data Access Committee Office (DACO) will review your DCF (Data Contribution Form)
+* ⏳ Sit back while your submission is being evaluated 
