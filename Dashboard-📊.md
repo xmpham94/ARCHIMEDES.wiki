@@ -6,7 +6,9 @@ Tip: If you come across any page that does not display fully, navigate to your b
 
 Your dashboard is the first thing you see whenever logging into ARCHIMEDES. What you see on that page will depend on your role and permissions.
 
-`SCREENSHOT TO INCLUDE`
+<kbd><img width="1920" height="911" alt="image" src="https://github.com/user-attachments/assets/5c102f0d-63da-4b13-ac18-d8add1dba89d" /></kbd>
+
+`SCREENSHOT TO BE UPDATED`
 
 From the dashboard you can easily view:
 
