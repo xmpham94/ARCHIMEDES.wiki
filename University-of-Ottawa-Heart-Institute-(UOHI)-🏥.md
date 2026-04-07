@@ -22,13 +22,13 @@ The following section outlines the process for transferring data to ARCHIMEDES t
 * Wait for DACO approval
 * Create your project in ARCHIMEDES by providing all required information
 
-➡️ ** Step 2: Data Request & Review (ARCHIMEDES → UOHI) 📨**
+➡️ **Step 2: Data Request & Review (ARCHIMEDES → UOHI) 📨**
 * ARCHIMEDES initiates the data request based on your project information
 * ARCHIMEDES submits the Data Request Form to the UOHI Privacy Office
 * The Privacy Office reviews the request
 * Once approved, you will be contacted by the Privacy team to grant access to your data location
 
-➡️ **Step 3: De-identification (UOHI) 🔐 **
+➡️ **Step 3: De-identification (UOHI) 🔐**
 * Your data is reviewed and prepared to meet privacy requirements.
 * De-identification is processed from the granted access  data storage location
 * Your data is reviewed by the appropriate team:
@@ -36,7 +36,7 @@ The following section outlines the process for transferring data to ARCHIMEDES t
 * Behavioral / clinical data/ non imaging data → UOHI Privacy Team
 * A final verification ensures all data is properly de-identified
 
-➡️ ** Step 4: Data Transfer & Ingestion in ARCHIMEDES 📤**
+➡️ **Step 4: Data Transfer & Ingestion in ARCHIMEDES 📤**
 * Your data is securely transferred and made available in ARCHIMEDES.
 * Approved data are uploaded to the designated shared drive either by UOHI IT, UOHI Privacy, or the UOHI ARCHIMEDES team)
 * ARCHIMEDES accesses the data directly (no duplication required)
