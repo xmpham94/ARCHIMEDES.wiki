@@ -1,6 +1,6 @@
 Some studies collect multiple types of data. To create your project accurately, you will be asked to select all data types used in your study. 
 
-Data Types Guide
+**Data Types Guide**:
 * [[📊 Behavioural]]
  Participant actions, habits, or self-reported experiences
  Examples: surveys, questionnaires, cognitive tests, activity logs
