@@ -4,6 +4,6 @@ To access this feature, from the dashboard, go to _Imaging_  and select _Image U
 
 <kbd><img width="1000" height="341" alt="image" src="https://github.com/user-attachments/assets/033edafd-db1d-4caa-9de7-74898002ef6c" /></kbd>
 
-<kbd><img width="1000" height="350" alt="image" src="https://github.com/user-attachments/assets/ba834a75-947e-4ff2-8bdb-885b5c55c016" />
+<kbd><img width="950" height="350" alt="image" src="https://github.com/user-attachments/assets/ba834a75-947e-4ff2-8bdb-885b5c55c016" />
 </kbd>
 
