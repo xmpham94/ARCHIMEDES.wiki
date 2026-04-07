@@ -26,4 +26,4 @@ To access this feature, from the dashboard, go to _Imaging_  and select _Image U
 * The results for that upload will appear in the Log Viewer 📝 (top-right of the screen).
 
 4️⃣ **Toggle Between Views**
-Use the drop-down menu in the Log Viewer to switch between
+Use the drop-down menu in the Log Viewer to switch between a detailed view of all pipeline output, or a summary view of key pipeline steps.
