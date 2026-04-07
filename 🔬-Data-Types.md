@@ -2,10 +2,10 @@ Some studies collect multiple types of data. To create your project accurately, 
 
 **Data Types Guide**:
 * [[📊 Behavioural]]
- Participant actions, habits, or self-reported experiences
+  - Participant actions, habits, or self-reported experiences
  Examples: surveys, questionnaires, cognitive tests, activity logs
 * [[🖼️ Imaging]]
- Visual or radiological data capturing anatomy or function
+  - Visual or radiological data capturing anatomy or function
  Examples: MRI, CT scans, X-rays, ultrasound, PET scans
 * [[🧪 Biospecimen]]
  Biological samples collected for analysis
