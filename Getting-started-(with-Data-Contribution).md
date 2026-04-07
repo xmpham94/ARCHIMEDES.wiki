@@ -6,8 +6,8 @@
 ---
 
 #### ➡️ 2. [[Account Creation]]  
-↳ **2.1.** [[How to create an account in ARCHIMEDES as a Primary Investigator]]  
-↳ **2.2.** [[Getting access to ARCHIMEDES as a non-PI user]]
+↳ **2.1.** [[How to create an account in ARCHIMEDES as a Primary Investigator 👤]]  
+↳ **2.2.** [[Getting access to ARCHIMEDES as a non-PI user 🔑]]
 
 ---
 
