@@ -20,7 +20,7 @@ Some studies collect multiple types of data. To create your project accurately, 
   - Additional clinical or physiological data not included above
   - Examples: vital signs (blood pressure, temperature), lab results, height, weight
 
-💡 Tip: Many studies include multiple data types—select all that apply to accurately represent your study’s dataset.
+💡** Tip**: Many studies include multiple data types—select all that apply to accurately represent your study’s dataset.
 
 <kbd><img width="792" height="561" alt="image" src="https://github.com/user-attachments/assets/8afedd28-432b-4ccd-83c8-aa79030e5542" />
 </kbd>
