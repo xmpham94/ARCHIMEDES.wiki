@@ -8,4 +8,4 @@ Home > Participant list > Participant #####/FDGP00000
 
 In this example, the path shows that you are viewing a specific participant profile data within the Participant section.
 
-<kbd><img width="850" height="278" alt="image" src="https://github.com/user-attachments/assets/c38f9739-6af4-4e00-9f94-ad44c146ca09" /><kbd/>
+<kbd><img width="850" height="278" alt="image" src="https://github.com/user-attachments/assets/c38f9739-6af4-4e00-9f94-ad44c146ca09" /></kbd>
