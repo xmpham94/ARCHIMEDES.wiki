@@ -1,4 +1,4 @@
-🔐 Secure File Transfer (SFTP)
+🔐 **Secure File Transfer (SFTP)**
 
 Use this method when you need to transfer large files or sensitive data securely. SFTP is commonly used when your institution requires encrypted data transfer
 
