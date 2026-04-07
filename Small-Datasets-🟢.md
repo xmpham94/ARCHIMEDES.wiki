@@ -1,5 +1,5 @@
 **How to use ARCHIMEDES to transfer small datasets**
-* Use this method if your files are smaller. Ideal for datasets under [size TBD]
+* Use this method if your files are smaller. Ideal for datasets under `[size TBD]`
 * No data preparation required
 * Upload directly through your browser
 * This is a simple, easy-to-use option
