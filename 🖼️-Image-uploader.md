@@ -19,6 +19,8 @@ To access this feature, from the dashboard, go to _Imaging_  and select _Image U
 * View all previously uploaded files.
 * Use the Selection Filter 🔍 to search or narrow down by name, date, or other criteria.
 
+<kbd><img width="1000" height="472" alt="image" src="https://github.com/user-attachments/assets/605228d8-500d-4d19-b025-760e2f227eea" /></kbd>
+
 3️⃣ **View Pipeline Output**
 * Click on any row in the data table.
 * The results for that upload will appear in the Log Viewer 📝 (top-right of the screen).
