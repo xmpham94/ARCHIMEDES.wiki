@@ -10,7 +10,7 @@
 
 <kbd><img width="548" height="872" alt="image" src="https://github.com/user-attachments/assets/8c1c76e9-8023-467d-ad00-28146436b923" /></kbd>
 
-<kbd><img width="500" height="288" alt="image" src="https://github.com/user-attachments/assets/0f92d368-f8de-45eb-83c8-017cd2097b8b" /></kbd>
+<kbd><img width="548" height="288" alt="image" src="https://github.com/user-attachments/assets/0f92d368-f8de-45eb-83c8-017cd2097b8b" /></kbd>
 
 * You will then receive an email confirmation of your account request, as seen below
 
