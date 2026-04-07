@@ -16,7 +16,7 @@ Data Types Guide
 * [[⌚🔄 Wearables & Continuous Monitoring]]
  Data collected over time via devices or sensors
  Examples: heart rate, sleep patterns, activity tracking from smartwatches or wearable sensors
-* 📏 Other Measurements
+* [[📏 Other Measurements]]
  Additional clinical or physiological data not included above
  Examples: vital signs (blood pressure, temperature), lab results, height, weight
 
