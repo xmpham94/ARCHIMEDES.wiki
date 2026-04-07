@@ -3,23 +3,22 @@ Some studies collect multiple types of data. To create your project accurately, 
 **Data Types Guide**:
 * [[📊 Behavioural]]
   - Participant actions, habits, or self-reported experiences
- Examples: surveys, questionnaires, cognitive tests, activity logs
+  - Examples: surveys, questionnaires, cognitive tests, activity logs
 * [[🖼️ Imaging]]
   - Visual or radiological data capturing anatomy or function
- Examples: MRI, CT scans, X-rays, ultrasound, PET scans
+  - Examples: MRI, CT scans, X-rays, ultrasound, PET scans
 * [[🧪 Biospecimen]]
   - Biological samples collected for analysis
  Examples: blood, tissue, saliva, urine
 * [[🧬 Genetics]]
   - Molecular or genomic data derived from DNA or RNA
- Examples: whole genome sequencing, genotyping, gene expression data
+  - Examples: whole genome sequencing, genotyping, gene expression data
 * [[⌚🔄 Wearables & Continuous Monitoring]]
   - Data collected over time via devices or sensors
- 
-Examples: heart rate, sleep patterns, activity tracking from smartwatches or wearable sensors
+  - Examples: heart rate, sleep patterns, activity tracking from smartwatches or wearable sensors
 * [[📏 Other Measurements]]
  - Additional clinical or physiological data not included above
- Examples: vital signs (blood pressure, temperature), lab results, height, weight
+ - Examples: vital signs (blood pressure, temperature), lab results, height, weight
 
 💡 Tip: Many studies include multiple data types—select all that apply to accurately represent your study’s dataset.
 
