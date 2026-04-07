@@ -9,3 +9,34 @@ Data submitted to ARCHIMEDES must comply with applicable privacy regulations and
 
 
 The following section outlines the process for transferring data to ARCHIMEDES through UOHI. The workflow involves coordination between the Principal Investigator (PI), ARCHIMEDES, and UOHI teams to ensure data is securely reviewed, de-identified, and ingested.
+
+<img width="641" height="830" alt="image" src="https://github.com/user-attachments/assets/832d3da5-4e1f-43f5-8fe6-153000cf4b74" />
+
+👤 **Step 1: Project Setup (PI)**
+* Set up your project in ARCHIMEDES before initiating any data transfer.
+* Confirmed you are on the approved PI list from UOHI
+* Create your [ARCHIMEDES account](https://archimedes.loris.ca/?page=request)
+* Create a new project 
+* Complete and submit the Data Contribution Form (DCF)
+* Wait for DACO approval
+* Create your project in ARCHIMEDES by providing all required information
+
+**📨 Step 2: Data Request & Review (ARCHIMEDES → UOHI)**
+* ARCHIMEDES initiates the data request based on your project information
+* ARCHIMEDES submits the Data Request Form to the UOHI Privacy Office
+* The Privacy Office reviews the request
+* Once approved, you will be contacted by the Privacy team to grant access to your data location
+
+**🔐 Step 3: De-identification (UOHI)**
+* Your data is reviewed and prepared to meet privacy requirements.
+* De-identification is processed from the granted access  data storage location
+* Your data is reviewed by the appropriate team:
+* Imaging data → UOHI IT
+* Behavioral / clinical data/ non imaging data → UOHI Privacy Team
+* A final verification ensures all data is properly de-identified
+
+**📤 Step 4: Data Transfer & Ingestion in ARCHIMEDES**
+* Your data is securely transferred and made available in ARCHIMEDES.
+* Approved data are uploaded to the designated shared drive either by UOHI IT, UOHI Privacy, or the UOHI ARCHIMEDES team)
+* ARCHIMEDES accesses the data directly (no duplication required)
+* Data is ingested according to your project specifications
