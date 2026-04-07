@@ -12,6 +12,7 @@ The following section outlines the process for transferring data to ARCHIMEDES t
 
 <img width="641" height="830" alt="image" src="https://github.com/user-attachments/assets/832d3da5-4e1f-43f5-8fe6-153000cf4b74" />
 
+
 ➡️ **Step 1: Project Setup (PI) 👤**
 * Set up your project in ARCHIMEDES before initiating any data transfer.
 * Confirmed you are on the approved PI list from UOHI
