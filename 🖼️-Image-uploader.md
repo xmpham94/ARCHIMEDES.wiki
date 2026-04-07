@@ -12,4 +12,4 @@ To access this feature, from the dashboard, go to _Imaging_  and select _Image U
 * Select your DICOM scan files from your computer.
 * Click Upload ➡️ your files will be added to ARCHIMEDES.
 
-<kbd><img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/06c26620-7dcb-4eae-8983-1bfe2b9b14af" /></kbd>
+<kbd><img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/06c26620-7dcb-4eae-8983-1bfe2b9b14af" /></kbd>
