@@ -1,6 +1,6 @@
 The image uploader feature allows you to upload DICOM scan sessions and browse past uploads.
 
-To access this feature, from the dashboard please go to the Imaging tab and select Image Uploader
+To access this feature, from the dashboard, go to _Imaging _  and select _Image Uploader_
 
 <kbd><img width="1252" height="427" alt="image" src="https://github.com/user-attachments/assets/033edafd-db1d-4caa-9de7-74898002ef6c" /></kbd>
 
