@@ -52,7 +52,7 @@ _Figure 1. Schematic outlining ARCHIMEDES technical structure_
 ---
 
 ### ➡️ 6. [[How to search for data in ARCHIMEDES 🔍]] 
-↳ **6.1.** [[The Advanced Data Explorer process (TBD)]]  
+↳ **6.1.** [[The Advanced Data Explorer process]]  
 
 ---
 
