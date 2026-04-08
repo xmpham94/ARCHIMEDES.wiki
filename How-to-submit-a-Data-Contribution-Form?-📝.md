@@ -1,4 +1,4 @@
-* From the dashboard, go to Data requests  and click on _Create New Project_
+* From the dashboard, go to _Data requests_  and click on _Create New Project_
 
 <kbd><img width="900" height="556" alt="image" src="https://github.com/user-attachments/assets/fec09b12-4f17-4f61-bcde-10277c3c4984" /></kbd>
 
