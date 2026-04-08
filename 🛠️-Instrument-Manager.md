@@ -14,11 +14,11 @@ A new page will appear giving you the option to browse or upload  instruments.
 
 
 **Browse tabColumn descriptions:**
-  ** Instrument: Name of the instrument
-  ** Instrument Type: Either PHP or Instrument Builder (LINST file)
-  ** Table Installed: Shows if the instrument’s data table exists (Exists or Missing)
-  ** Table Valid: Indicates if the database is correctly set up for the instrument
-  ** Pages Valid: Indicates if all required instrument pages are properly configured
+   * Instrument: Name of the instrument
+   * Instrument Type: Either PHP or Instrument Builder (LINST file)
+   * Table Installed: Shows if the instrument’s data table exists (Exists or Missing)
+   * Table Valid: Indicates if the database is correctly set up for the instrument
+   * Pages Valid: Indicates if all required instrument pages are properly configured
 
 ➡️ **To upload**
 
