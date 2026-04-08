@@ -2,3 +2,12 @@ Click on Instrument Manager under the Admin tab to view the list of instruments 
 This feature also lets you create new behavioural forms within your ARCHIMEDES database.
 
 <kbd><img width="825" height="317" alt="image" src="https://github.com/user-attachments/assets/5091c7b6-e5f2-48d8-8d86-83553aa92b41" /></kbd>
+
+A new page will appear giving you the option to browse or upload  instruments.
+
+➡️ To browse 
+
+Use the filters to search for an instrument. The table will show details about each instrument, including whether it is properly set up in the system.
+
+<kbd><img width="1860" height="868" alt="image" src="https://github.com/user-attachments/assets/123be97a-9a4b-436b-85c8-d15bbce43ec2" /></kbd>
+
