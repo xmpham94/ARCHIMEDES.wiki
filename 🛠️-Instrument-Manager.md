@@ -31,3 +31,6 @@ If your ARCHIMEDES account has this feature enabled, you’ll see the Upload tab
 
 <kbd><img width="1000" height="467" alt="image" src="https://github.com/user-attachments/assets/123be97a-9a4b-436b-85c8-d15bbce43ec2" /></kbd>
 
+<kbd><img width="1071" height="586" alt="image" src="https://github.com/user-attachments/assets/5f34fa28-3d7b-462a-9036-5bbef7f8a3fc" /></kbd>
+
+
