@@ -19,7 +19,7 @@ A new page will appear giving you the option to browse or upload  instruments.
    * _Instrument Type_: Either PHP or Instrument Builder (LINST file)
    * _Table Installed_: Shows if the instrument’s data table exists (Exists or Missing)
    * _Table Valid_: Indicates if the database is correctly set up for the instrument
-   * _ Pages Valid_: Indicates if all required instrument pages are properly configured
+   * _Pages Valid_: Indicates if all required instrument pages are properly configured
 
 ➡️ **To upload**
 
