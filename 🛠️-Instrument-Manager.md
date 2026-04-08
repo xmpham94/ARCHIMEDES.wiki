@@ -12,9 +12,9 @@ A new page will appear giving you the option to browse or upload  instruments.
 
 <img width="1000" height="467" alt="image" src="https://github.com/user-attachments/assets/336969b3-5782-41ba-8aae-accdb3643f31" />
 
+---
 
 **Browse tabColumn descriptions:**
-
    * Instrument: Name of the instrument
    * Instrument Type: Either PHP or Instrument Builder (LINST file)
    * Table Installed: Shows if the instrument’s data table exists (Exists or Missing)
