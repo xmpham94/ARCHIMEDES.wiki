@@ -15,11 +15,11 @@ A new page will appear giving you the option to browse or upload  instruments.
 ---
 
 **Browse tabColumn descriptions:**
-   * Instrument: Name of the instrument
-   * Instrument Type: Either PHP or Instrument Builder (LINST file)
-   * Table Installed: Shows if the instrument’s data table exists (Exists or Missing)
-   * Table Valid: Indicates if the database is correctly set up for the instrument
-   * Pages Valid: Indicates if all required instrument pages are properly configured
+   * _Instrument_: Name of the instrument
+   * _Instrument Type_: Either PHP or Instrument Builder (LINST file)
+   * _Table Installed_: Shows if the instrument’s data table exists (Exists or Missing)
+   * _Table Valid_: Indicates if the database is correctly set up for the instrument
+   * _ Pages Valid_: Indicates if all required instrument pages are properly configured
 
 ➡️ **To upload**
 
@@ -28,10 +28,6 @@ If your ARCHIMEDES account has this feature enabled, you’ll see the Upload tab
 * Click Install Instrument to add it to ARCHIMEDES.
 
 **ℹ️Note**: After installing the instrument, you’ll need to manually assign it to the study before it can be used. This step is done through the back-end system.
-
-
-
-
 
 <kbd><img width="1000" height="467" alt="image" src="https://github.com/user-attachments/assets/123be97a-9a4b-436b-85c8-d15bbce43ec2" /></kbd>
 
