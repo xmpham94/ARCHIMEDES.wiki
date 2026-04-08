@@ -13,5 +13,24 @@ A new page will appear giving you the option to browse or upload  instruments.
 <img width="1000" height="467" alt="image" src="https://github.com/user-attachments/assets/336969b3-5782-41ba-8aae-accdb3643f31" />
 
 
+**Browse tabColumn descriptions:**
+** Instrument: Name of the instrument
+** Instrument Type: Either PHP or Instrument Builder (LINST file)
+** Table Installed: Shows if the instrument’s data table exists (Exists or Missing)
+** Table Valid: Indicates if the database is correctly set up for the instrument
+** Pages Valid: Indicates if all required instrument pages are properly configured
+
+➡️ **To upload**
+
+If your ARCHIMEDES account has this feature enabled, you’ll see the Upload tab where you can add new instruments created with the Instrument Builder.
+Click Browse to select a LINST file from your computer, 
+Click Install Instrument to add it to ARCHIMEDES.
+
+ℹ️Note: After installing the instrument, you’ll need to manually assign it to the study before it can be used. This step is done through the back-end system.
+
+
+
+
+
 <kbd><img width="1000" height="467" alt="image" src="https://github.com/user-attachments/assets/123be97a-9a4b-436b-85c8-d15bbce43ec2" /></kbd>
 
