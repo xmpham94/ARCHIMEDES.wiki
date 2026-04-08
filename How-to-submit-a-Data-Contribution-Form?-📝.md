@@ -31,8 +31,8 @@ _Sincerely,  the ARCHIMEDES team_
  
 <kbd><img width="714" height="759" alt="image" src="https://github.com/user-attachments/assets/7db39aee-1f8d-45eb-bd63-373a0eb15c90" /></kbd>
 
-➡️  Complete the Data Contribution Form (DCF) available on the provided MS form link
- - For your reference, a non-fillable version of the form is also attached below.
+➡️  Complete the Data Contribution Form (DCF) available on the provided MS form link.
+For your reference, a non-fillable version of the form is also attached below.
 
 ➡️  Send The DCF (pdf format) with the requested supporting material to the Data Access Committee Office (DACO) @ [archimedes.daco@ottawaheart.ca](mailto:archimedes.daco@ottawaheart.ca)
 
