@@ -24,10 +24,10 @@ A new page will appear giving you the option to browse or upload  instruments.
 ➡️ **To upload**
 
 If your ARCHIMEDES account has this feature enabled, you’ll see the Upload tab where you can add new instruments created with the Instrument Builder.
-Click Browse to select a LINST file from your computer, 
-Click Install Instrument to add it to ARCHIMEDES.
+* Click Browse to select a LINST file from your computer, 
+* Click Install Instrument to add it to ARCHIMEDES.
 
-ℹ️Note: After installing the instrument, you’ll need to manually assign it to the study before it can be used. This step is done through the back-end system.
+**ℹ️Note**: After installing the instrument, you’ll need to manually assign it to the study before it can be used. This step is done through the back-end system.
 
 
 
