@@ -7,14 +7,14 @@ The image uploader feature allows you to upload DICOM scan sessions and browse p
 <kbd><img width="950" height="350" alt="image" src="https://github.com/user-attachments/assets/ba834a75-947e-4ff2-8bdb-885b5c55c016" />
 </kbd>
 
-1️⃣ **Upload** Your DICOM Scan Sessions
+➡️ **Upload** Your DICOM Scan Sessions
 * Go to the Upload tab.
 * Select your DICOM scan files from your computer.
 * Click _Submit_ ➡️ your files will be added to ARCHIMEDES.
 
 <kbd><img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/06c26620-7dcb-4eae-8983-1bfe2b9b14af" /></kbd>
 
-2️⃣ **Browse** Past Uploads
+➡️ **Browse** Past Uploads
 * Switch to the Browse tab.
 * View all previously uploaded files.
 * Use the Selection Filter 🔍 to search or narrow down by name, date, or other criteria.
