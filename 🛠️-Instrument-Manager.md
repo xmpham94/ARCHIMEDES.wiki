@@ -10,5 +10,8 @@ A new page will appear giving you the option to browse or upload  instruments.
 * Use the filters to search for an instrument. 
 * The table will show details about each instrument, including whether it is properly set up in the system.
 
+<img width="1000" height="467" alt="image" src="https://github.com/user-attachments/assets/336969b3-5782-41ba-8aae-accdb3643f31" />
+
+
 <kbd><img width="1000" height="467" alt="image" src="https://github.com/user-attachments/assets/123be97a-9a4b-436b-85c8-d15bbce43ec2" /></kbd>
 
