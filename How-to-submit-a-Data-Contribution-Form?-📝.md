@@ -12,7 +12,7 @@
 
 <kbd> <img width="786" height="819" alt="image" src="https://github.com/user-attachments/assets/f434d0fc-952e-4b42-b6ff-c8fc03f89c1e" /></kbd>
 
-* Click Submit to Create New Project 
+* Click _Submit to Create New Project _
 * Once the New Project creation is submitted, a unique Request ID will be generated for the project, and a confirmation email will be sent to you. An example email is seen below:
 
 Email text:
