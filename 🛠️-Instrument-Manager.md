@@ -5,9 +5,9 @@ This feature also lets you create new behavioural forms within your ARCHIMEDES d
 
 A new page will appear giving you the option to browse or upload  instruments.
 
-➡️ To browse 
+➡️ **To browse **
 
 Use the filters to search for an instrument. The table will show details about each instrument, including whether it is properly set up in the system.
 
-<kbd><img width="1860" height="868" alt="image" src="https://github.com/user-attachments/assets/123be97a-9a4b-436b-85c8-d15bbce43ec2" /></kbd>
+<kbd><img width="1000" height="586" alt="image" src="https://github.com/user-attachments/assets/123be97a-9a4b-436b-85c8-d15bbce43ec2" /></kbd>
 
