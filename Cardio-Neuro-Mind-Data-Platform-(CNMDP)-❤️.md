@@ -12,6 +12,35 @@ The CNMDP supports diverse research data types using specialized tools, such as 
 * Wearables – High-frequency time-series data (sensor, wearable, physiological streams)
 * [Superset](https://superset-cnmdp.camh.ca/login/)
 
+### Data preparation
+
+The ARCHIMEDES clinical pipeline automates the process of importing REDCap study data into LORIS. It handles instrument installation, candidate and session creation, and data ingestion in a single run.
+The following must be set up in LORIS before running the data ingestion pipeline:
+* Project - Your study project must already exist in LORIS (e.g., "CNMDP").
+Site -The site where data was collected must already exist in LORIS (e.g., "University of Ottawa Heart Institute", “The Royal/IMHR”).
+* Cohort – The participant cohort must exist and be linked to the project (e.g., “Affected,” “Not-Affected,” “Control”)..
+* Visits - Each REDCap event (e.g., visit_1_arm_1, visit_2_arm_1) must be registered as a visit in LORIS and linked to the project and cohort. The pipeline does not create visit definitions automatically. 
+
+All of the above will be created by the ARCHIMEDES technical team on the database; you just need to ensure that they exist when preparing the data and sharing it.
+
+➡️ **Preparing Your Data**
+Place your files in the expected folder structure:
+---
+
+{base_path}/{ProjectName}/
+├── project.json
+├── deidentified-raw/
+│   └── clinical/
+│       └── redcap_data.csv
+├── documentation/
+│   └── data_dictionary/
+│       └── data_dict.csv
+│
+
+➡️  **Data Dictionary File** (documentation/data_dictionary/)
+This is the REDCap data dictionary exported from your REDCap project. It defines all the instruments and their fields. Place the CSV file in the data_dictionary folder. The pipeline will use it to install instruments into LORIS automatically.
+
+
 ### Data transfer 
 
 To prepare data for ingestion into ARCHIMEDES, the data must be structured according to the specifications defined by the [ARCHIMEDES ingestion pipelines](https://github.com/aces/archimedes-pipelines) (available as a reference). Each data type (e.g., imaging, behavioural, biospecimen...) must be prepared separately and follow the specific formatting requirements for that data type.
