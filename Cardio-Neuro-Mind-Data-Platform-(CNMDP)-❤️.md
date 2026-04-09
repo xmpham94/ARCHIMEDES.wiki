@@ -49,5 +49,3 @@ This is the REDCap data dictionary exported from your REDCap project. It defines
 To prepare data for ingestion into ARCHIMEDES, the data must be structured according to the specifications defined by the [ARCHIMEDES ingestion pipelines](https://github.com/aces/archimedes-pipelines) (available as a reference). Each data type (e.g., imaging, behavioural, biospecimen...) must be prepared separately and follow the specific formatting requirements for that data type.
 
 Data ingestion refers to the process of importing and organizing the data within the ARCHIMEDES platform so that it can be securely stored, managed, and accessed. This step is managed by the CNMDP and ARCHIMEDES technical teams and is therefore transparent to the user. No action is required from the user at this stage.
-
-For reference, the ARCHIMEDES Data Ingestion guidelines for behavioural data are available [here](https://docs.google.com/document/d/1QgkF85c_FDSzAINXeDtxiX6h1f8v9ZaD/edit).
