@@ -16,7 +16,7 @@ The CNMDP supports diverse research data types using specialized tools, such as 
 
 The ARCHIMEDES clinical pipeline automates the process of importing REDCap study data into ARCHIMEDES. It handles instrument installation, candidate and session creation, and data ingestion in a single run.
 The following must be set up in ARCHIMEDES before running the data ingestion pipeline:
-* **Project** –  Your study project must already exist in LORIS (e.g., "CNMDP").
+* **Project** –  Your study project must already exist in ARCHIMEDES (e.g., "CNMDP").
 * **Site** – The site where data was collected must already exist in LORIS (e.g., "University of Ottawa Heart Institute", “The Royal/IMHR”).
 * **Cohort** – The participant cohort must exist and be linked to the project (e.g., “Affected,” “Not-Affected,” “Control”)..
 * **Visits** –  Each REDCap event (e.g., visit_1_arm_1, visit_2_arm_1) must be registered as a visit in LORIS and linked to the project and cohort. The pipeline does not create visit definitions automatically. 
