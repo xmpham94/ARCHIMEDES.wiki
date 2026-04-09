@@ -14,7 +14,7 @@ The CNMDP supports diverse research data types using specialized tools, such as 
 
 ### Data preparation
 
-The ARCHIMEDES clinical pipeline automates the process of importing REDCap study data into ARCHIMEDES. It handles instrument installation, candidate and session creation, and data ingestion in a single run.
+The ARCHIMEDES clinical pipeline **automates** the process of importing REDCap study data into ARCHIMEDES. It handles instrument installation, candidate and session creation, and data ingestion in a single run.
 The following must be set up in ARCHIMEDES before running the data ingestion pipeline:
 * **Project** –  Your study project must already exist in ARCHIMEDES (e.g., "CNMDP").
 * **Site** – The site where data was collected must already exist in LORIS (e.g., "University of Ottawa Heart Institute", “The Royal/IMHR”).
