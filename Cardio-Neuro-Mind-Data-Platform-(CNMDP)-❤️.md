@@ -1,5 +1,8 @@
 As a [CNMDP](https://www.theroyal.ca/research-facilities/cardio-neuro-mind-data-platform/) user, the data originates from a structured database. Data preparation and transfer are handled automatically on the back end through coordination between the CNMDP and ARCHIMEDES technical teams. Researchers are therefore only required to focus on data collection, while the technical teams manage the preparation and secure transfer of the data to the defined project site.
 
+<kbd><img width="2550" height="3300" alt="CNMDP Data Workflow to ARCHIMEDES (1)" src="https://github.com/user-attachments/assets/2e223bc9-f56d-4d4a-bb26-5cb2a08b882c" /></kbd>
+
+
 ### Data capture
 
 The CNMDP supports diverse research data types using specialized tools, such as those for behavioral assessments, imaging, and biospecimen tracking. The tools listed below are the most frequently used across studies in the CNMDP.
