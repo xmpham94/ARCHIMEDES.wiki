@@ -39,6 +39,7 @@ Place your files in the expected folder structure:
 │
 ```
 ➡️  **Data Dictionary File** (documentation/data_dictionary/)
+
 This is the REDCap data dictionary exported from your REDCap project. It defines all the instruments and their fields. Place the CSV file in the data_dictionary folder. The pipeline will use it to install instruments into LORIS automatically.
 
 
