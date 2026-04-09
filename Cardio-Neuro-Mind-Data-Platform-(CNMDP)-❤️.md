@@ -2,7 +2,6 @@ As a [CNMDP](https://www.theroyal.ca/research-facilities/cardio-neuro-mind-data-
 
 <kbd><img width="816" height="1056" alt="CNMDP Data Workflow to ARCHIMEDES (2)" src="https://github.com/user-attachments/assets/fa6e6ac8-0402-4f84-8035-671801a83437" /></kbd>
 
-
 ### Data capture
 
 The CNMDP supports diverse research data types using specialized tools, such as those for behavioral assessments, imaging, and biospecimen tracking. The tools listed below are the most frequently used across studies in the CNMDP.
