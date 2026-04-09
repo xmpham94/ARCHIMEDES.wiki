@@ -24,9 +24,10 @@ The following must be set up in ARCHIMEDES before running the data ingestion pip
 All of the above will be created by the ARCHIMEDES technical team on the database; you just need to ensure that they exist when preparing the data and sharing it.
 
 ➡️ **Preparing Your Data**
+
 Place your files in the expected folder structure:
 ---
-
+```
 {base_path}/{ProjectName}/
 ├── project.json
 ├── deidentified-raw/
@@ -36,7 +37,7 @@ Place your files in the expected folder structure:
 │   └── data_dictionary/
 │       └── data_dict.csv
 │
-
+```
 ➡️  **Data Dictionary File** (documentation/data_dictionary/)
 This is the REDCap data dictionary exported from your REDCap project. It defines all the instruments and their fields. Place the CSV file in the data_dictionary folder. The pipeline will use it to install instruments into LORIS automatically.
 
