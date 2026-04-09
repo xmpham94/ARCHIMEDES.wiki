@@ -26,7 +26,7 @@ All of the above will be created by the ARCHIMEDES technical team on the databas
 ➡️ **Preparing Your Data**
 
 Place your files in the expected folder structure:
----
+
 ```
 {base_path}/{ProjectName}/
 ├── project.json
