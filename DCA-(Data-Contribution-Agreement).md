@@ -12,12 +12,13 @@ Before proceeding, users must confirm that all contributed data will be handled 
   * ARCHIMEDES governance policies 🏛️
 
 ➡️ What Happens Next? 🔍
+If you are a Principal Investigator, please visit this page:
+* ➡️ [[How to create an account in ARCHIMEDES as a Principal Investigator 👤]]
 
-#### ➡️ [[How to create an account in ARCHIMEDES as a Principal Investigator 👤]]
+Once your account is created, please see:
+* ➡️ [[How to submit a Data Contribution Form? 📝]]
 
-#### ➡️ [[Getting access to ARCHIMEDES as a non‐Principal Investigator user 🔑]]
+If you are a not a Principal Investigator, please visit:
+* ➡️ [[Getting access to ARCHIMEDES as a non‐Principal Investigator user 🔑]]
 
-#### ➡️ [[How to submit a Data Contribution Form? 📝]]
-
-#### ➡️ [[How to create a new project in ARCHIMEDES? ➕]]
    
