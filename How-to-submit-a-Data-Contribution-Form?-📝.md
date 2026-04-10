@@ -34,7 +34,7 @@ _Sincerely,  the ARCHIMEDES team_
 ➡️  Complete the Data Contribution Form (DCF) available on the provided MS form link.
 For your reference, a non-fillable version of the form is also attached below.
 
-➡️  Send The DCF (pdf format) with the requested supporting material to the Data Access Committee Office (DACO) @ [archimedes.daco@ottawaheart.ca](mailto:archimedes.daco@ottawaheart.ca)
+➡️  **Send The DCF (pdf format) with the requested supporting material to the Data Access Committee Office (DACO) at [archimedes.daco@ottawaheart.ca](mailto:archimedes.daco@ottawaheart.ca)**
 
 ➡️  This  New Project creation will be pending until the DACO uploads the approved DCF
 
