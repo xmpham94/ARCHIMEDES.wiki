@@ -4,7 +4,7 @@
 
 ➡️  A Create New Project window will open, prompting you to enter the study name and the Principal Investigator’s (PI’s) information
 
-**ℹ️Note**: PI information is autopopulated based on the account information. If the information you see is incorrect, you can modify it in the "my preferences" section under their name.
+**ℹ️Note**: PI information is autopopulated based on the account information. If the information you see is incorrect, you can modify it in the "my preferences" section under your name.
 
 <kbd><img width="617" height="310" alt="image" src="https://github.com/user-attachments/assets/ed7603aa-6115-404b-ad3e-e3b57737bb08" /></kbd>
 
