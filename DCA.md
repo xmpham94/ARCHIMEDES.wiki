@@ -2,7 +2,7 @@ This agreement is established once per organization and will provide contributio
 
 Once your organization has a DCA (Data Contribution Agreement) in place:
 * 👩‍🔬 Authorized Principal Investigators (PIs)
-Your institution approves designated PIs 
+  - Your institution approves designated PIs 
 * 🧑‍💻 PI Account Creation
 Approved PIs can then create their accounts in the system.
 * 📜 Agree to Terms of Use
