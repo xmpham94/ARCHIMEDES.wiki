@@ -12,5 +12,12 @@ Before proceeding, users must confirm that all contributed data will be handled 
   * ARCHIMEDES governance policies 🏛️
 
 ➡️ What Happens Next? 🔍
-* 📂 Once everything is completed, the ARCHIMEDES Data Access Committee Office (DACO) will review your DCF (Data Contribution Form)
-* ⏳ Sit back while your submission is being evaluated 
+
+#### ➡️ [[How to create an account in ARCHIMEDES as a Principal Investigator 👤]]
+
+#### ➡️ [[Getting access to ARCHIMEDES as a non‐Principal Investigator user 🔑]]
+
+#### ➡️ [[How to submit a Data Contribution Form? 📝]]
+
+#### ➡️ [[How to create a new project in ARCHIMEDES? ➕]]
+   
