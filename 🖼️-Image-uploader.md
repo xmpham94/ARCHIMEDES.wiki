@@ -14,7 +14,7 @@ The image uploader feature allows you to upload DICOM scan sessions and browse p
 
 <kbd><img width="700" height="350" alt="image" src="https://github.com/user-attachments/assets/06c26620-7dcb-4eae-8983-1bfe2b9b14af" /></kbd>
 
-2️⃣ **Browse** Past Uploads
+2️⃣ **Browse** 
 * Switch to the Browse tab.
 * View all previously uploaded files.
 * Use the Selection Filter 🔍 to search or narrow down by name, date, or other criteria.
