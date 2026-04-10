@@ -1,4 +1,4 @@
-ARCHIMEDES is guided by a clear and trusted leadership committee structure who perform portfolio-specific decision-making and advisory functions. These committees include the ARCHIMEDES Leadership, Joint Liaison, Community Partners, the Data Access Committee (DAC), and the Data Access Compliance Office (DACO).
+ARCHIMEDES is guided by a clear and trusted committee structure who perform portfolio-specific decision-making and advisory functions. These committees include the ARCHIMEDES Leadership, Joint Liaison, Community Partners, the Data Access Committee (DAC), and the Data Access Compliance Office (DACO).
 
 The Data Access Committee (DAC) oversees requests from prospective Data Users to access Controlled Access data with the administrative support of the Data Access Committee Office (DACO).
 The ARCHIMEDES Data Access Committee (DAC) Terms of Reference can be found [here](https://osf.io/vd89b/files/p4dct). 
