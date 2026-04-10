@@ -1,16 +1,16 @@
-➡️  From the dashboard, go to _Data requests_  and click on _Create New Project_
+➡️  From the dashboard, go to _Data requests_  and click on _Create New Project_.
 
 <kbd><img width="900" height="556" alt="image" src="https://github.com/user-attachments/assets/fec09b12-4f17-4f61-bcde-10277c3c4984" /></kbd>
 
-➡️  A Create New Project window will open, prompting you to enter the study name and the Principal Investigator’s (PI’s) information
+➡️  A Create New Project window will open, prompting you to enter the study name and the Principal Investigator’s (PI’s) information.
 
 **ℹ️Note**: PI information is autopopulated based on the account information. If the information you see is incorrect, you can modify it in the "my preferences" section under your name.
 
-➡️  Click _Submit to Create New Project_
+➡️  Click _Submit to Create New Project_.
 
 <kbd><img width="617" height="310" alt="image" src="https://github.com/user-attachments/assets/ed7603aa-6115-404b-ad3e-e3b57737bb08" /></kbd>
 
-➡️  You can click on the status to review details of the project approval status
+➡️  You can click on the status to review details of the project approval status.
 
 <kbd> <img width="786" height="819" alt="image" src="https://github.com/user-attachments/assets/f434d0fc-952e-4b42-b6ff-c8fc03f89c1e" /></kbd>
 
