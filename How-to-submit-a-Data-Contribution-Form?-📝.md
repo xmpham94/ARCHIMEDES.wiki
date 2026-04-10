@@ -51,3 +51,5 @@ For your reference, a non-fillable version of the form is also attached below.
 <kbd><img width="700" height="750" alt="image" src="https://github.com/user-attachments/assets/be26b61f-43f3-42cf-b5f8-e4636d2bf093" />/<kbd>
 
 ➡️  Once the DCF is approved by the DACO, proceed to the next step and complete the project information.
+
+➡️ [[How to create a new project in ARCHIMEDES? ➕]]
