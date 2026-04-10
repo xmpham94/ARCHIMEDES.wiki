@@ -4,7 +4,7 @@ Requesting an account as a Principal Investigator:
 
 In this section, we will guide you step by step on how to set-up an ARCHIMEDES account to access the platform.
 
-#### ➡️ 2.1. [[How to create an account in ARCHIMEDES as a Primary Investigator 👤]]
+#### ➡️ 2.1. [[How to create an account in ARCHIMEDES as a Principal Investigator 👤]]
 
 #### ➡️ 2.2. [[Getting access to ARCHIMEDES as a non-PI user 🔑]]
 
