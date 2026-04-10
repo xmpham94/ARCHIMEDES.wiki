@@ -4,9 +4,9 @@
 
 ➡️  A Create New Project window will open, prompting you to enter the study name and the Principal Investigator’s (PI’s) information
 
-➡️  Click _Submit to Create New Project_
-
 **ℹ️Note**: PI information is autopopulated based on the account information. If the information you see is incorrect, you can modify it in the "my preferences" section under your name.
+
+➡️  Click _Submit to Create New Project_
 
 <kbd><img width="617" height="310" alt="image" src="https://github.com/user-attachments/assets/ed7603aa-6115-404b-ad3e-e3b57737bb08" /></kbd>
 
