@@ -9,7 +9,7 @@ Some studies collect multiple types of data. To create your project accurately, 
   - Examples: MRI, CT scans, X-rays, ultrasound, PET scans
 * [[🧪 Biospecimen]]
   - Biological samples collected for analysis
- Examples: blood, tissue, saliva, urine
+  - Examples: blood, tissue, saliva, urine
 * [[🧬 Genetics]]
   - Molecular or genomic data derived from DNA or RNA
   - Examples: whole genome sequencing, genotyping, gene expression data
