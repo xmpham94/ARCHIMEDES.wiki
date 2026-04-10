@@ -13,7 +13,7 @@ ARCHIMEDES (Advanced Research Collaboration for Health Integration, Medical Expl
 
 The schematic below outlines the overall structure and technical capabilities of ARCHIMEDES. Many different data types can be ingested into the platform. Once ingested, the data can be harmonized and federated through the data management platform. In addition, users have access to many different tools to aid with their analytical needs. This includes tools for data processing, biostatistical analyses, visualization, and more.
 
-<p align="center"><kbd><img width="613" height="343" alt="image" src="https://github.com/user-attachments/assets/2e666d10-70e6-42e6-ba32-62a12edb3297" /><kbd/></p>
+<p align="center"><kbd><img width="713" height="443" alt="image" src="https://github.com/user-attachments/assets/2e666d10-70e6-42e6-ba32-62a12edb3297" /><kbd/></p>
 
 _Figure 1. Schematic outlining ARCHIMEDES technical structure_
 
