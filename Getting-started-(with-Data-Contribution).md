@@ -1,7 +1,7 @@
 
 #### ➡️ 1. [[Establish a Data Contribution Agreement (DCA)]]  
 ↳ **1.1.** [[DCA (Data Contribution Agreement)]]  
-↳ **1.2.** [[ARCHIMEDES Data Access Committee (DAC) and its office]]
+↳ **1.2.** [[ARCHIMEDES Data Access Committee (DAC) and Data Access Compliance Office (DACO)]]
 
 ---
 
