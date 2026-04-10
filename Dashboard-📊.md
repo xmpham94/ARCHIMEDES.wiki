@@ -1,4 +1,4 @@
-ARCHIMEDES is divided into sections,which are organized in a menu along the top of your screen.
+ARCHIMEDES is divided into sections, which are organized in a menu along the top of your screen.
 The section names will appear as you hover over any of these menu items. At any point, you
 can click on ARCHIMEDES or the home icon to go back to the Dashboard.
 
