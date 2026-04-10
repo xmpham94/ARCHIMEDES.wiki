@@ -14,7 +14,7 @@ A new page will appear giving you the option to browse or upload  instruments.
 
 ---
 
-**Browse tabColumn descriptions:**
+**Browse column descriptions:**
    * _Instrument_: Name of the instrument
    * _Instrument Type_: Either PHP or Instrument Builder (LINST file)
    * _Table Installed_: Shows if the instrument’s data table exists (Exists or Missing)
