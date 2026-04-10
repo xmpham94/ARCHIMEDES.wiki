@@ -21,7 +21,7 @@ The image uploader feature allows you to upload DICOM scan sessions and browse p
 
 <kbd><img width="1000" height="472" alt="image" src="https://github.com/user-attachments/assets/605228d8-500d-4d19-b025-760e2f227eea" /></kbd>
 
-3️⃣ **View Pipeline Output**
+3️⃣ `**View Pipeline Output** TBD`
 * Click on any row in the data table.
 * The results for that upload will appear in the Log Viewer 📝 (top-right of the screen).
 
