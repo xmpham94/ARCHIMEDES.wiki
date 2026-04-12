@@ -13,7 +13,7 @@ Some studies collect multiple types of data. To create your project accurately, 
 * [[🧬  Omics]]
   - Molecular or genomic data derived from DNA or RNA
   - Examples: whole genome sequencing, genotyping, gene expression data
-* [[⌚🔄 Wearables & Continuous Monitoring]]
+* [[⌚🔄 Wearables and continuous monitoring]]
   - Data collected over time via devices or sensors
   - Examples: heart rate, sleep patterns, activity tracking from smartwatches or wearable sensors
 * [[📏 Other Measurements]]
