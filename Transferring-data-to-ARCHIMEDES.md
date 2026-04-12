@@ -9,7 +9,7 @@ The sections below describe each of these transfer methods in more detail and pr
 ---
 
 #### ➡️ 3.2. [[Large Datasets 🔵]]    
-↳ **3.2.1.** [[📦 Data preparation]]  
+↳ **3.2.1.** [[Data preparation 📦]]  
 ↳ **3.2.2.** [[ 🚀 How to use ARCHIMEDES to transfer large datasets]]
 
 ---
