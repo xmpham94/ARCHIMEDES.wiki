@@ -31,6 +31,7 @@ ARCHIMEDES has a flexible user-centric data governance structure, enabling Data 
 Data on ARCHIMEDES is presently shared through two tiers:
 1. ****Controlled Access****
 Data is made available to authorized users that can request access by creating an account, and submitting a Data Access Request (DAR) for the user’s specific data of interest. This is reviewed by the Data Access Committee ( DAC), who verifies the applicant and approves the request. 
+
 ℹ️: DARs can only be submitted by Principal Investigators (PI).
 
 2. ****Open Access****
