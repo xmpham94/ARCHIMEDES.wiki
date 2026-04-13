@@ -20,6 +20,24 @@ The schematic below outlines the overall structure and technical capabilities of
 
 _Figure 1. Schematic outlining ARCHIMEDES technical structure_
 
+## What types of data are hosted?
+
+[ARCHIMEDES](http://www.archimedesdata.ca/)[ARCHIMEDES](http://www.archimedesdata.ca/) hosts multimodal curated health data, including, but not limited to, research data, behavioural data, imaging data, biomaterials data, and administrative data. This includes both data derived from human research participants, and data not derived from human research participants (i.e., Pre-Clinical Data). 
+
+## How can a user access data hosted on ARCHIMEDES?
+
+ARCHIMEDES has a flexible user-centric data governance structure, enabling Data Contributors to select the tier of data governance.
+
+Data on ARCHIMEDES is presently shared through two tiers:
+1. ****Controlled Access****
+Data is made available to authorized users that can request access by creating an account, and submitting a Data Access Request (DAR) for the user’s specific data of interest. This is reviewed by the Data Access Committee ( DAC), who verifies the applicant and approves the request. 
+ℹ️: DARs can only be submitted by Principal Investigators (PI).
+
+2. ****Open Access****
+Data is made openly available through ARCHIMEDES, on a public website that anyone can access. To use Open Access data, Open Access Users must first agree to a Terms of Use that requires them to use data exclusively for research purposes, to respect the applicable ethical and legal restrictions on data use, and to adhere to other applicable governance commitments.
+
+A third tier, **Registered Data Access**, will be available for ARCHIMEDES users in the next phase of the platform’s development.
+
 # Table of Contents
 
 ### ➡️ 1. [[Getting started (with Data Contribution)]] 
