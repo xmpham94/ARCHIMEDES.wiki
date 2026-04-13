@@ -22,7 +22,7 @@ _Figure 1. Schematic outlining ARCHIMEDES technical structure_
 
 ## What types of data are hosted?
 
-[ARCHIMEDES](http://www.archimedesdata.ca/)[ARCHIMEDES](http://www.archimedesdata.ca/) hosts multimodal curated health data, including, but not limited to, research data, behavioural data, imaging data, biomaterials data, and administrative data. This includes both data derived from human research participants, and data not derived from human research participants (i.e., Pre-Clinical Data). 
+[ARCHIMEDES](http://www.archimedesdata.ca/) hosts multimodal curated health data, including, but not limited to, research data, behavioural data, imaging data, biomaterials data, and administrative data. This includes both data derived from human research participants, and data not derived from human research participants (i.e., Pre-Clinical Data). 
 
 ## How can a user access data hosted on ARCHIMEDES?
 
