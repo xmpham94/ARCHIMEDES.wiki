@@ -3,7 +3,7 @@ In this section, you will be asked to provide general information about your pro
 <kbd><img width="718" height="735" alt="image" src="https://github.com/user-attachments/assets/ab928336-7caf-4aab-8c8f-e0bcde3bf02e" /></kbd>
 
 💡**Tip**: When hovering over the 
-<img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/46da2fd9-a699-42a0-a08a-ba061542a64d" />
+<img width="25" height="25" alt="image" src="https://github.com/user-attachments/assets/46da2fd9-a699-42a0-a08a-ba061542a64d" />
 
 
 
