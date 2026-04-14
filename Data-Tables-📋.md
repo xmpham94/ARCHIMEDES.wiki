@@ -19,9 +19,11 @@ Some tables include additional filtering options.
 
 These allow you to further refine your search results.
 
-↕️ **Sort Table Columns**:You can easily sort the data displayed in the table.
+↕️ **Sort Table Columns**
+You can easily sort the data displayed in the table.
 ➡️ Click any column header to sort by that column.
 ➡️ Click again to toggle between:
+
      - Ascending order  
      - Descending order  
 
