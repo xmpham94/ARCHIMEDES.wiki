@@ -2,7 +2,7 @@ ARCHIMEDES is divided into sections, which are organized in a menu along the top
 The sub sections will appear as you hover over any of these menu items. At any point, you
 can click on ARCHIMEDES or the home icon to go back to the Dashboard.
 
-**Tip**: If you come across any page that does not display fully, navigate to your browser’s zoom function and zoom in or out. This may be the quick fix to any display issues.
+💡 **Tip**: If you come across any page that does not display fully, navigate to your browser’s zoom function and zoom in or out. This may be the quick fix to any display issues.
 
 Your dashboard is the first thing you see whenever logging into ARCHIMEDES. What you see on that page will depend on your role and permissions.
 
