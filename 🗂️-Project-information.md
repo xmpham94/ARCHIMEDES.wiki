@@ -6,4 +6,4 @@ The next step will ask you to provide contact details, the study protocol, insti
 
 <kbd><img width="718" height="735" alt="image" src="https://github.com/user-attachments/assets/e48d1c1f-5693-4f46-a11e-8bdb87cd8ac4" /></kbd>
 
-➡️ ****Next step****:[[🔬 Data Types]]
+➡️ ****Next step****: Selecting the [[🔬 Data Types]]
