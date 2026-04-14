@@ -18,4 +18,4 @@
 
 ➡️**Next step**: [[How to create a new project and contribute data to ARCHIMEDES?]]
 
-➡️ **What if you are not a PI**: [[Getting access to ARCHIMEDES as a non‐Principal Investigator user 🔑]]
+➡️**What if you are not a PI**: [[Getting access to ARCHIMEDES as a non‐Principal Investigator user 🔑]]
