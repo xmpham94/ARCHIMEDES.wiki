@@ -1,4 +1,8 @@
 The image uploader feature allows you to upload DICOM scan sessions and browse past uploads.
+The files you see in this tab depend on your permissions, as well as the sites and projects you’re part of.
+* By default, if you have permission to upload scans, you’ll only see the files you’ve uploaded in the Browse tab.
+* If you’re given broader access (for example, to all data within the project), you’ll also be able to view uploads from users working  whithin the same project.
+
 
 ➡️ To access this feature, from the dashboard, go to _Imaging_  and select _Image Uploader_
 
