@@ -13,4 +13,4 @@
 
 #### ➡️ 3.2. [[🛠️ Instrument Manager]]  
 
-If your data are bigger than `TBD`, please go visit the page on how to transfer [[Large Datasets 🔵]].
+If your data are bigger than `TBD`, please visit the page on how to transfer [[Large Datasets 🔵]].
