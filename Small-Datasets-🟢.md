@@ -16,9 +16,7 @@
 `2. MRI Technologist at the scanning site: This user would have access to the imaging uploader. This is where they would first upload the scan after a session using the imaging uploader -- upload tab, and they can then use the imaging uploader - browse tab to confirm the scan has been transmitted and the processing status. `
 `3. Study coordinators: This user would have access to the imaging browser. They need to interact with the scans per se, but it is good for them to be able to confirm that their participants' scans have been uploaded and ingested properly. `
 `4. Radiologist and other MRI QC expert: This user would have access to the imaging browser to access the scans at any site & they would also have access to the imaging QC permission to perform quality control on the images. `
-
-`<img width="462" height="295" alt="Screenshot 2026-04-16 at 3 06 00 PM" src="https://github.com/user-attachments/assets/7bb991e4-f070-4af6-9fde-e279ba498ec9" />`
-`<img width="462" height="295" alt="Screenshot 2026-04-16 at 3 06 00 PM" src="https://github.com/user-attachments/assets/7bb991e4-f070-4af6-9fde-e279ba498ec9" />`
+<img width="462" height="295" alt="Screenshot 2026-04-16 at 3 06 00 PM" src="https://github.com/user-attachments/assets/800866bd-2da0-4e07-9062-186ca5f67260" />
 
 `What is the difference between Imaging Brower and Imaging Uploader browser tab: The imaging uploader - browse tab provides you information about your recent upload, such as the progress of the imaging processing and where files are located. The imaging browser provides you a more general overview for coordinators. No details about the processing steps, but you have the general information of what was ingested and when as well as accessing the images. `
 
