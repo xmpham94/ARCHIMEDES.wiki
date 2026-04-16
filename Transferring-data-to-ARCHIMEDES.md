@@ -9,7 +9,7 @@ The data transfer will fall into three categories:
 * [[Large Datasets 🔵]] - involve higher data volumes that are more efficiently transferred in bulk using secure file transfer (SFTP), typically following data preparation steps to ensure integrity and performance. `size TBD` 
 * [[Custom Assisted Transfer 🛠️]] - is available for more complex or specialized requirements, with support from the ARCHIMEDES team.
 
-The sections below outline the recommended workflows and tools for each type of data transfer and examples are provided at the end.
+The sections below outline the recommended workflows and tools for each type of data transfer. Examples are provided at the end.
 
 #### ➡️ 3.1. [[Small Datasets 🟢]]  
 ↳ **3.1.1.** [[🖼️ Image uploader]]  
