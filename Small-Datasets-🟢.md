@@ -8,6 +8,8 @@
 
  `(feature to develop and should be the easiest user test case)`
 
+<img width="359" height="240" alt="image" src="https://github.com/user-attachments/assets/d99ba682-ea84-4690-a35c-73006841430a" />
+
 `One of the key differences is the permissions associated with these modules and the user role that would be associated with accessing each module. `
 `Below is a screenshot of the various permissions for each module. `
 
