@@ -1,8 +1,8 @@
 This section outlines the key processes for contributing data to and accessing the ARCHIMEDES platform. It covers the establishment of a Data Contribution Agreement (DCA), the roles of the Data Access Committee (DAC) and Data Access Compliance Office (DACO), account creation for both Principal Investigators and non-Principal Investigator users, and the steps involved in initiating a new project, including data submission and project setup within ARCHIMEDES.
 
 #### ➡️ 1.1. [[Establish a Data Contribution Agreement (DCA)]]  
-↳ **1.1.** [[DCA (Data Contribution Agreement)]]  
-↳ **1.2.** [[ARCHIMEDES Data Access Committee (DAC) and Data Access Compliance Office (DACO)]]
+↳ **1.1.1.** [[DCA (Data Contribution Agreement)]]  
+↳ **1.1.2.** [[ARCHIMEDES Data Access Committee (DAC) and Data Access Compliance Office (DACO)]]
 
 ---
 
