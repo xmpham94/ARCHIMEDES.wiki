@@ -11,7 +11,7 @@ Before proceeding, users must confirm that all contributed data will be handled 
   * Legal requirements ⚖️
   * ARCHIMEDES governance policies 🏛️
 
-➡️ What Happens Next? 🔍
+➡️ What Happens Next? 🔍  
 If you are a Principal Investigator, please visit this page:
 * ➡️ [[How to create an account in ARCHIMEDES as a Principal Investigator 👤]]
 
