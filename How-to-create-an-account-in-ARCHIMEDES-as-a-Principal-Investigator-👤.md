@@ -12,7 +12,7 @@
 
 <kbd><img width="548" height="288" alt="image" src="https://github.com/user-attachments/assets/0f92d368-f8de-45eb-83c8-017cd2097b8b" /></kbd>
 
-➡️ Step 4: Check your institutional Inbox. You will receive an email confirmation of your account request. It will also confirm if you need to, either establish a DCA agreement or if your institution already have one.
+➡️ Step 4: You will receive an email confirmation of your account request. 
 
 <kbd><img width="631" height="411" alt="image" src="https://github.com/user-attachments/assets/9dda4bfa-16af-4c71-91bc-401d94da06bf" /></kbd>
 
