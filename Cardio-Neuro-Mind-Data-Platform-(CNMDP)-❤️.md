@@ -26,7 +26,7 @@ The following must be set up in ARCHIMEDES before running the data ingestion pip
 * **Cohort** – The participant cohort must exist and be linked to the project (e.g., “Affected,” “Not-Affected,” “Control”)..
 * **Visits** –  Each REDCap event (e.g., visit_1_arm_1, visit_2_arm_1) must be registered as a visit in LORIS and linked to the project and cohort. The pipeline does not create visit definitions automatically. 
 
-All of the above will be created by the ARCHIMEDES technical team on the database; you just need to ensure that they exist when preparing the data and sharing it.
+All of the above will be created by the ARCHIMEDES technical team on the database.
 
 💡**Tip**: Health data may contain direct identifiers (e.g., names, health card numbers, exact addresses), indirect identifiers (e.g., date of birth, postal code, rare diagnoses), or embedded identifiers (e.g., metadata in imaging files or text within images). These elements must be carefully reviewed and either removed or modified to protect privacy.  
   
@@ -49,7 +49,7 @@ The files will be plaved in the expected folder structure:
 ```
 ➡️  **Data Dictionary File** (documentation/data_dictionary/)
 
-This is the REDCap data dictionary exported from your REDCap project. It defines all the instruments and their fields. Place the CSV file in the data_dictionary folder. The pipeline will use it to install instruments into LORIS automatically.
+This is the REDCap data dictionary exported from your REDCap project. It defines all the instruments and their fields. The pipeline will use it to install instruments into ARCHIMEDES automatically.
 
 ➡️  For reference, the ARCHIMEDES Data Ingestion guidelines for behavioural data are available [here](https://docs.google.com/document/d/1QgkF85c_FDSzAINXeDtxiX6h1f8v9ZaD/edit).
 
