@@ -3,7 +3,7 @@ As a [CNMDP](https://www.theroyal.ca/research-facilities/cardio-neuro-mind-data-
 ### Account creation 
 `Place holder - will CNNDP user create their own account?`
 
-<kbd><img width="816" height="1056" alt="CNMDP Data Workflow to ARCHIMEDES (2)" src="https://github.com/user-attachments/assets/fa6e6ac8-0402-4f84-8035-671801a83437" /></kbd>
+<kbd><img width="816" height="1056" alt="CNMDP Data Workflow to ARCHIMEDES (3)" src="https://github.com/user-attachments/assets/c494b519-4e9a-42ed-9b78-5a631a0a87c0" /></kbd>
 
 ### Data capture
 
