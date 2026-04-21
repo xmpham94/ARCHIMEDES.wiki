@@ -29,9 +29,9 @@ All of the above will be created by the ARCHIMEDES technical team on the databas
   
 ➡️ According to [ARCHIMEDES Data Submission](https://docs.google.com/document/d/1gpxSvGPcu3ioSSPNFqOJJtC5vvxRFu2t/edit), **Date of Birth** (DOB) is required as it supports data validation, structuring, and analysis (e.g., age consistency and longitudinal tracking). While the full format **MM-DD-YYYY** is preferred, users may alternatively provide **MM-YYYY** or **YYYY** when full DOB is not available or cannot be shared. If the year is not available, users may provide **age** only. In these cases, the system applies a default setting that calculates a standardized DOB based on the available information (month/year or age) to ensure consistency within the database structure, while still treating DOB as an indirect identifier and maintaining privacy protections.
 
-➡️ **Preparing Your Data**
+➡️ **Data preparation by CNMDP technical team**
 
-Place your files in the expected folder structure:
+The files will be plaved in the expected folder structure:
 
 ```
 {base_path}/{ProjectName}/
