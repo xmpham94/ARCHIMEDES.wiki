@@ -1,5 +1,8 @@
 As a [CNMDP](https://www.theroyal.ca/research-facilities/cardio-neuro-mind-data-platform/) user, the data originates from a structured database. Data preparation and transfer are handled automatically on the back end through coordination between the CNMDP and ARCHIMEDES technical teams. Researchers are therefore only required to focus on data collection, while the technical teams manage the preparation and secure transfer of the data to the defined project site.
 
+### Account creation 
+`Place holder - will CNNDP user create their own account?`
+
 <kbd><img width="816" height="1056" alt="CNMDP Data Workflow to ARCHIMEDES (2)" src="https://github.com/user-attachments/assets/fa6e6ac8-0402-4f84-8035-671801a83437" /></kbd>
 
 ### Data capture
