@@ -16,7 +16,9 @@
 
 <kbd><img width="631" height="411" alt="image" src="https://github.com/user-attachments/assets/9dda4bfa-16af-4c71-91bc-401d94da06bf" /></kbd>
 
-➡️ Step 5: Check your institutional inbox. You will receive an email from an ARCHIMEDES team member to either establish a DCA or confirm if your institution may already have established a DCA. 
+➡️ Step 5: Check your institutional inbox. 
+* * You will receive an email from an ARCHIMEDES team member to either establish a DCA or confirm if your institution may already have established a DCA. 
+* * Once an ARCHIMEDES team member reviews your account request, instructions on activating your account will be provided. 
 
 ➡️**Next step**: [[How to create a new project and contribute data to ARCHIMEDES?]]
 
