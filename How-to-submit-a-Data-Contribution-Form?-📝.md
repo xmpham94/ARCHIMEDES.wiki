@@ -10,7 +10,7 @@
 
 <kbd><img width="617" height="310" alt="image" src="https://github.com/user-attachments/assets/ed7603aa-6115-404b-ad3e-e3b57737bb08" /></kbd>
 
-➡️  You can click on the status to review details of the project approval status.
+➡️  From the dashboard, you can access the status of your project request under Project Requests.
 
 <kbd> <img width="786" height="819" alt="image" src="https://github.com/user-attachments/assets/f434d0fc-952e-4b42-b6ff-c8fc03f89c1e" /></kbd>
 
