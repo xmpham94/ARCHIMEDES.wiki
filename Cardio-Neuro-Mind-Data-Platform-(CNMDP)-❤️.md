@@ -34,7 +34,7 @@ All of the above will be created by the ARCHIMEDES technical team on the databas
 
 ➡️ **Data preparation by CNMDP technical team**
 
-The files will be plaved in the expected folder structure:
+The files will be placed in the expected folder structure:
 
 ```
 {base_path}/{ProjectName}/
