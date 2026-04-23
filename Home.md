@@ -14,7 +14,7 @@ ARCHIMEDES (Advanced Research Collaboration for Health Integration, Medical Expl
 
 ARCHIMEDES hosts curated multi-modal health research data, including behavioural, imaging, wearable, and biomaterials data, from both human research participants and non-human research data (i.e., pre-clinical data). 
 
-All data hosted on ARCHIMEDES are [coded and/or de-identified](https://archimedesdata.ca/resources/data-de-identification/) by the research team prior to upload.
+All data available on ARCHIMEDES are [coded and/or de-identified](https://archimedesdata.ca/resources/data-de-identification/) by the research team prior to upload.
 
 The schematic below outlines the overall structure and technical capabilities of ARCHIMEDES. Many different data types can be ingested into the platform. Once ingested, the data can be harmonized and federated through the data management platform. In addition, users have access to many different tools to aid with their analytical needs. This includes tools for data processing, biostatistical analyses, visualization, and more.
 
