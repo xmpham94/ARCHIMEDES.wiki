@@ -29,4 +29,6 @@
 
 #### ➡️ 3.2. [[🛠️ Instrument Manager]]  
 
+#### ➡️ 3.3. [[Electrophysiology]]
+
 If your data are bigger than `TBD`, please visit the page on how to transfer [[Large Datasets 🔵]].
