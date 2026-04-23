@@ -17,4 +17,4 @@ The Electrophysiology Browser module allows you to review, filter, annotate and 
 `Note: The participant must already be registered in ARCHIMEDES and the visit label must be known for the study.
 `
 
-Pay attention to the Notes for upload rules. Your dataset should be [BIDS-compliant](https://bids-specification.readthedocs.io/) .
+Your dataset should be [BIDS-compliant](https://bids-specification.readthedocs.io/).
