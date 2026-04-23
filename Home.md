@@ -10,10 +10,11 @@ More information can be found in our [FAQ](https://www.archimedesdata.ca/frequen
 
 ## What is ARCHIMEDES?  
 
-ARCHIMEDES (Advanced Research Collaboration for Health Integration, Medical Exploration, and Data Synthesis) is a bilingual national health data platform that enables researchers to collect, manage, share, and perform analysis, including biostatistical analyses, predictive modelling, data visualization and artificial intelligence. ARCHIMEDES is equipped to collect or ingest multimodal brain, heart, and mind data (e.g., behavioural data, imaging data, biobank materials data, and administrative data). 
- 
-ARCHIMEDES offers a multi-modal informatics infrastructure to provide users access to curated and federated health data, with open-access repository and advanced predictive analytics functionality. All data hosted on ARCHIMEDES are [de-identified and/or coded](https://archimedesdata.ca/resources/data-de-identification/) by the research team prior to upload.
+ARCHIMEDES (Advanced Research Collaboration for Health Integration, Medical Exploration, and Data Synthesis) is a platform that enables researchers to store, manage, share, and access highly-structured health-related research data. It also provides a High-Performance Computing (HPC) environment, through which users can analyze ARCHIMEDES data. 
 
+ARCHIMEDES hosts curated multi-modal health research data, including behavioural, imaging, wearable, and biomaterials data, from both human research participants and non-human research data (i.e., pre-clinical data). 
+
+All data hosted on ARCHIMEDES are [coded and/or de-identified](https://archimedesdata.ca/resources/data-de-identification/) by the research team prior to upload.
 
 The schematic below outlines the overall structure and technical capabilities of ARCHIMEDES. Many different data types can be ingested into the platform. Once ingested, the data can be harmonized and federated through the data management platform. In addition, users have access to many different tools to aid with their analytical needs. This includes tools for data processing, biostatistical analyses, visualization, and more.
 
