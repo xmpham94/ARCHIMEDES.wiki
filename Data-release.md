@@ -9,7 +9,7 @@
 
 ➡️ Then, PIs can initiate the release process through a formal written request that outlines the components of the dataset (e.g., specific instruments,  visits, modalities, or cohorts) to be shared.
 
-➡️  Data to be released is then prepared in a secure staging environment, with or without assistance of the ARCHIMEDES Technical Team (as described below). 
-➡️ A final written sign-off from the PI to the DACO confirms that the curated dataset is accurate and ready for release through the chosen tier.
+➡️  Data to be released is then prepared in a secure staging environment, with or without assistance of the ARCHIMEDES Technical Team (as described below).   
+➡️ A final written sign-off from the PI to the DACO confirms that the curated dataset is accurate and ready for release through the chosen tier.  
 ➡️ he DACO then instructs the ARCHIMEDES Technical Team to release the data.
-This two-step confirmation process—initial request and final sign-off ensures alignment with consents and ethics approvals applicable to the data, and Collection-level data contribution forms.
+This two-step confirmation—process—initial request and final sign-off—ensures alignment with consents and ethics approvals applicable to the data, and Collection-level data contribution forms.
