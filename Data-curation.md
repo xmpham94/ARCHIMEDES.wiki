@@ -1,6 +1,6 @@
 `TBD`
 
-
+(from [Ethics and Data Governance Framework](https://www.archimedesdata.ca/wp-content/uploads/2026/01/ARCHIMEDES-Ethics-and-Data-Governance-Framework_Version-1_January-2026-1.pdf) page 19)  
 
 `9.13 Data Curation and Validation`
 `There are two main approaches to preparing data in the staging environment:`
