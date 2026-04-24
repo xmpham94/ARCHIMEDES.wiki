@@ -4,7 +4,7 @@
 
 ``After preparation, the PI formally requests release of the dataset into the chosen access tier of Controlled Access or Open Access.``
 ### Preparing Data for Release
-(from [Ethics and Data Governance Framework](https://www.archimedesdata.ca/wp-content/uploads/2026/01/ARCHIMEDES-Ethics-and-Data-Governance-Framework_Version-1_January-2026-1.pdf) page 19)
+(from [Ethics and Data Governance Framework](https://www.archimedesdata.ca/wp-content/uploads/2026/01/ARCHIMEDES-Ethics-and-Data-Governance-Framework_Version-1_January-2026-1.pdf) page 19)  
 ➡️  After transferring data to ARCHIMEDES, Principal Investigators and their Contributor Users can first analyze and manipulate the uploaded data in the Private Environment.
 
 ➡️ Then, PIs can initiate the release process through a formal written request that outlines the components of the dataset (e.g., specific instruments,  visits, modalities, or cohorts) to be shared.
