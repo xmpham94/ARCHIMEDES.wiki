@@ -7,7 +7,7 @@ Once your organization has a DCA (Data Contribution Agreement) in place:
   - Your institution approves designated PIs 
 * 🧑‍💻 PI Account Creation  
   - Approved PIs can then create their accounts in the system
-* 📜 Agree to Terms of Use
+* 📜 Agree to Terms of Use  
 Before proceeding, users must confirm that all contributed data will be handled and shared according to:
   * Ethical approvals ✅
   * Legal requirements ⚖️
