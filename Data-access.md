@@ -1,7 +1,7 @@
 ARCHIMEDES uses a flexible, user-centric data governance model that allows Data Contributors to select the appropriate level of data sharing.
 
 Currently, data is shared through two access tiers:
-
+  
 ➡️ #### 2.1. [[Open Access 🔓]]
 
 Data is publicly available through ARCHIMEDES.
