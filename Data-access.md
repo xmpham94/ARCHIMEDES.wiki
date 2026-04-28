@@ -1,4 +1,6 @@
-ARCHIMEDES uses a flexible, user-centric data governance model that allows Data Contributors to select the appropriate level of data sharing.
+Data submitted to ARCHIMEDES will be made available either as Open Access or through a Controlled Access tier.
+
+The access level selected by the data contributor must be based on the authorizations associated with the data. This includes providing an appropriate ethical and legal justification for sharing, such as research participant consent, an ethics waiver of informed consent, or other applicable legal authority for data release
 
 Currently, data is shared through two access tiers:
   
