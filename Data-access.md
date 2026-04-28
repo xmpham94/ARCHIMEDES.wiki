@@ -2,7 +2,7 @@ ARCHIMEDES uses a flexible, user-centric data governance model that allows Data 
 
 Currently, data is shared through two access tiers:
   
-➡️ #### 2.1. [[Open Access 🔓]]
+#### ➡️ 2.1. [[Open Access 🔓]]
 
 Data is publicly available through ARCHIMEDES.
 
@@ -10,7 +10,7 @@ Data is publicly available through ARCHIMEDES.
 * Users must agree to the Terms of Use before accessing the data
 * The Terms require that data is used only for research purposes and in compliance with ethical, legal, and governance requirements
 
-➡️ #### 2.2. [[Controlled Access 🔒]]
+#### ➡️ 2.2. [[Controlled Access 🔒]]
 
 Data is available only to **authorized** users.
 
