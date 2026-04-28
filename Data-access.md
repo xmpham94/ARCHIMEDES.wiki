@@ -20,6 +20,6 @@ Data is available only to **authorized** users.
 
 ℹ️ Note: Only Principal Investigators (PIs) can submit DARs.
 
-**Coming Soon**
+➡️  **Coming Soon**
 
 A third tier, Registered Data Access, will be introduced in a future phase of the platform.
