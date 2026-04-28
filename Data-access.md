@@ -24,4 +24,4 @@ Data is available only to **authorized** users.
 
 ➡️  **Coming Soon**
 
-A third tier, Registered Data Access, will be introduced in a future phase of the platform.
+A third tier, **Registered Data Access**, will be introduced in a future phase of the platform.
