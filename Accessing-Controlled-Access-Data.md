@@ -7,4 +7,4 @@ Controlled Access data in ARCHIMEDES is available to Data Users and their author
 ➡️ The DAC reviews applications 
 ➡️ The DAC grants access when applicants meet the criteria outlined in the ARCHIMEDES Data Access Committee Evaluation Criteria. 
 
-More information can be found in the [DACO Procedures (Data Access) ](https://osf.io/vd89b/files/tm97c). 
+💡 More information can be found in the [DACO Procedures (Data Access) ](https://osf.io/vd89b/files/tm97c). 
