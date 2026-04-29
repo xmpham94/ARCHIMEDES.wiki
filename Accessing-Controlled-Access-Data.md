@@ -1,6 +1,6 @@
 Controlled Access data in ARCHIMEDES is available to Data Users and their authorized Principal Investigators (PIs) for approved research purposes.
 
-➡️ To request access, PIs must create an ARCHIMEDES account and submit a **Data Access Request**(DAR) form. 
+➡️ To request access, PIs must create an ARCHIMEDES account and submit a **Data Access Request** (DAR) form.   
 ➡️ This form includes details such as the requested datasets, the intended research purpose, and the identities of all Authorized Users on the research team.    
 ➡️ The ARCHIMEDES DACO first reviews the DAR to ensure it is complete and contains the information required for evaluation by the ARCHIMEDES Data Access Committee (DAC).   
 ➡️ If needed, the DACO works with applicants to revise the request until it is ready for DAC review, at which point it is forwarded to the Committee.
