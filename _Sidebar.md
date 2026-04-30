@@ -8,11 +8,6 @@
 
 ---
 
-➡️ **2. [[Data access]]**  
-
-Note for myself should we put sections _How to search for data_ and  _processing tools after data access?_
----
-
 ➡️ **2. [[Navigating the ARCHIMEDES Data Portal]]**  
 ↳ **2.1.** [[Dashboard 📊]]  
 ↳ **2.2.** [[Navigation path 🧭]]  
@@ -26,6 +21,12 @@ Note for myself should we put sections _How to search for data_ and  _processing
 ↳ **3.2.** [[Large Datasets 🔵]]   
 ↳ **3.3.** [[Custom Assisted Transfer 🛠️]]   
 ↳ **3.4.** [[Example Workflows 💡]]
+
+---
+
+➡️ **4. [[Data access]]**  
+
+Note for myself should we put sections _How to search for data_ and  _processing tools after data access?_
 
 ---
 
