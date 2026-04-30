@@ -1,5 +1,5 @@
 
-ℹ️ **Note:** Access to Controlled Access Data is limited to approved Principal Investigators (PIs) and requires authorization through ARCHIMEDES.
+⚠️ **Note:** Access to Controlled Access Data is limited to approved Principal Investigators (PIs) and requires authorization through ARCHIMEDES.
 
 ---
 
