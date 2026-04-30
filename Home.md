@@ -69,20 +69,27 @@ A third tier, **Registered Data Access**, will be available for ARCHIMEDES users
 
 ---
 
-### ➡️ 4. [[Data curation]] 
+### ➡️ 4. [[Data Access]] 
 
 ---
 
-### ➡️ 5. [[Data release]]  
+### ➡️ 5. [[How to search for data in ARCHIMEDES 🔍]] 
+↳ **5.1.** [[The Advanced Data Explorer process]]  
 
 ---
 
-### ➡️ 6. [[How to search for data in ARCHIMEDES 🔍]] 
-↳ **6.1.** [[The Advanced Data Explorer process]]  
+### ➡️ 6. [[ARCHIMEDES processing tools ⚙️]]  
+↳ **6.1.** [[How to process data in ARCHIMEDES 🛠️]]
 
 ---
 
-### ➡️ 7. [[ARCHIMEDES processing tools ⚙️]]  
-↳ **7.1.** [[How to process data in ARCHIMEDES 🛠️]]
+### ➡️ 7. [[Data curation]] 
+
+---
+
+### ➡️ 8. [[Data release]]  
+
+---
+
 
 
