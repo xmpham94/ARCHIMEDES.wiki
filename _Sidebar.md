@@ -25,8 +25,8 @@
 ---
 
 ➡️ **4. [[Data Access]]**  `page in progress and section # TBC`
-
-Note for myself should we put sections _How to search for data_ and  _processing tools after data access?_
+↳ **4.1.** [[Open Access 🔓]]  
+↳ **4.2.** [[Controlled Access 🔒]] 
 
 ---
 
