@@ -48,6 +48,8 @@ The DAC reviews applications based on:
 - ✔️ Compliance with consent, data use conditions, and policies  
 - ✔️ Required documentation (e.g., ethics approval, list of authorized users)
 
+💡 More information can be found in the [DAC Evaluation Criteria ](https://osf.io/vd89b/files/wqksv).
+
 ---
 
 ### ➡️ Decision outcomes
