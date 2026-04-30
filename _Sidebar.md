@@ -30,18 +30,19 @@ Note for myself should we put sections _How to search for data_ and  _processing
 
 ---
 
-➡️ **4. [[Data curation]]**  
+➡️ **5. [[How to search for data in ARCHIMEDES 🔍]]**  
+↳ **5.1.** [[The Advanced Data Explorer process]]  
 
 ---
 
-➡️ **5. [[Data release]]**  
+➡️ **6. [[ARCHIMEDES processing tools ⚙️]]**  
+↳ **6.1.** [[How to process data in ARCHIMEDES 🛠️]]
+
+
+➡️ **7. [[Data curation]]**  
 
 ---
 
-➡️ **6. [[How to search for data in ARCHIMEDES 🔍]]**  
-↳ **6.1.** [[The Advanced Data Explorer process]]  
+➡️ **8. [[Data release]]**  
 
 ---
-
-➡️ **7. [[ARCHIMEDES processing tools ⚙️]]**  
-↳ **7.1.** [[How to process data in ARCHIMEDES 🛠️]]
