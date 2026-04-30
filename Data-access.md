@@ -4,7 +4,7 @@ The access level selected by the data contributor must be based on the authoriza
 
 Currently, data is shared through two access tiers:
   
-#### ➡️ 2.1. [[Open Access 🔓]]
+#### ➡️ 4.1. [[Open Access 🔓]]
 
 Data is publicly available through ARCHIMEDES.
 
@@ -12,7 +12,7 @@ Data is publicly available through ARCHIMEDES.
 * Users must agree to the Terms of Use before accessing the data
 * The Terms require that data is used only for research purposes and in compliance with ethical, legal, and governance requirements
 
-#### ➡️ 2.2. [[Controlled Access 🔒]]
+#### ➡️ 4.2. [[Controlled Access 🔒]]
 
 Data is available only to **authorized** users.
 
