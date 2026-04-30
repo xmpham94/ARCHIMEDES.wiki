@@ -24,9 +24,9 @@
 
 ---
 
-➡️ **4. [[Data Access]]**  `page in progress and section # TBC`
-↳ **4.1.** [[Open Access 🔓]]  
-↳ **4.2.** [[Controlled Access 🔒]] 
+➡️ **4. [[Data Access]]**  `page in progress`    
+↳ **4.1.** [[Open Access 🔓]]    
+↳ **4.2.** [[Controlled Access 🔒]]   
 
 ---
 
