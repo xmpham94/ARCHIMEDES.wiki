@@ -10,7 +10,7 @@
 
 ➡️ **2. [[Data access]]**  
 
-Note for myself should we put sections _How to search for data_ and  _processing tools after data access? _
+Note for myself should we put sections _How to search for data_ and  _processing tools after data access?_
 ---
 
 ➡️ **2. [[Navigating the ARCHIMEDES Data Portal]]**  
