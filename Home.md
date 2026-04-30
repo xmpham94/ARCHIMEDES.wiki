@@ -70,6 +70,8 @@ A third tier, **Registered Data Access**, will be available for ARCHIMEDES users
 ---
 
 ### ➡️ 4. [[Data Access]] 
+↳ **4.1.** [[Open Access 🔓]]  
+↳ **4.2.** [[Controlled Access 🔒]] 
 
 ---
 
