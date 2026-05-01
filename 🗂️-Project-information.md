@@ -1,6 +1,7 @@
 In this section, you will be asked to provide general information about your project. This includes the study name, study design, study population, and the expected number of participants. You will also be asked to specify the participant groups from whom the study will recruit participants or collect data (e.g., patients with a specific condition, healthy volunteers, children, adults, healthcare professionals, students).
 
-<kbd><img width="718" height="735" alt="image" src="https://github.com/user-attachments/assets/ab928336-7caf-4aab-8c8f-e0bcde3bf02e" /></kbd>
+<kbd><img width="772" height="1210" alt="image" src="https://github.com/user-attachments/assets/8f977094-b534-4412-9a39-af6a5d1896d9" />
+</kbd>
 
 💡**Tip**: a tooltip will appear when you hover over the icon <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/46da2fd9-a699-42a0-a08a-ba061542a64d" />
 
