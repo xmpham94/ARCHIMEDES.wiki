@@ -20,7 +20,7 @@ The schematic below outlines the overall structure and technical capabilities of
 
 <p align="center"><kbd><img width="713" height="443" alt="image" src="https://github.com/user-attachments/assets/2e666d10-70e6-42e6-ba32-62a12edb3297" /><kbd/></p>
 
-`image to redo`
+`image to be udapted`
 
 _Figure 1. Schematic outlining ARCHIMEDES technical structure_
 
