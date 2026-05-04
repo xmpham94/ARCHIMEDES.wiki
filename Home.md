@@ -12,7 +12,7 @@ More information can be found in our [FAQ](https://www.archimedesdata.ca/frequen
 
 ARCHIMEDES (**A**dvanced **R**esearch **C**ollaboration for **H**ealth **I**ntegration, **MED**ical **E**xploration, and data **S**ynthesis) is a platform that enables researchers to store, manage, share, and access highly-structured health-related research data. It also provides a High-Performance Computing (HPC) environment, through which users can analyze ARCHIMEDES data. 
 
-ARCHIMEDES hosts curated multi-modal health research data, including behavioural, imaging, wearable, and biomaterials data, from both human research participants and non-human research data (i.e., pre-clinical data). 
+ARCHIMEDES hosts curated multi-modal health research data, including behavioural, imaging, wearable,  omics data (genomics, proteomics, transcriptomics, metabolomics, etc.) and biomaterials data, from both human research participants and non-human research data (i.e., pre-clinical data). 
 
 All data available on ARCHIMEDES are [coded and/or de-identified](https://archimedesdata.ca/resources/data-de-identification/) by the research team prior to upload.
 
