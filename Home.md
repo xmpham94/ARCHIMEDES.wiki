@@ -18,8 +18,6 @@ For more details, refer to the [FAQ](https://www.archimedesdata.ca/frequently-as
 
 ARCHIMEDES (**A**dvanced **R**esearch **C**ollaboration for **H**ealth **I**ntegration, **MED**ical **E**xploration, and data **S**ynthesis) is a platform that enables researchers to store, manage, share, and access highly-structured health-related research data. It also provides a High-Performance Computing (HPC) environment, through which users can analyze ARCHIMEDES data. 
 
-ARCHIMEDES hosts curated multi-modal health research data, including behavioural, imaging, wearable,  omics data (genomics, proteomics, transcriptomics, metabolomics, etc.) and biomaterials data, from both human research participants and non-human research data (i.e., pre-clinical data). 
-
 All data available on ARCHIMEDES are [coded and/or de-identified](https://archimedesdata.ca/resources/data-de-identification/) prior to upload to ensure privacy and compliance.
 
 ## Why use ARCHIMEDES? 🤝
@@ -39,7 +37,7 @@ By simplifying how health data is accessed and used, ARCHIMEDES helps researcher
 
 ## What types of data are hosted? 🧬
 
-[ARCHIMEDES](http://www.archimedesdata.ca/) hosts multimodal curated health data, including, but not limited to, research data, behavioural data, imaging data, biomaterials data...This includes both data derived from human research participants, and data not derived from human research participants (i.e., Pre-Clinical Data). 
+ARCHIMEDES hosts curated multi-modal health research data, including behavioural, imaging, wearable,  omics data (genomics, proteomics, transcriptomics, metabolomics, etc.) and biomaterials data, from both human research participants and non-human research data (i.e., pre-clinical data). 
 
 ## How can a user access data hosted on ARCHIMEDES? 🔐
 
