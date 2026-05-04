@@ -24,7 +24,7 @@ All data available on ARCHIMEDES are [coded and/or de-identified](https://archim
 
 Health research is often slowed down by scattered data, complex infrastructure, and limited access to high-quality datasets.
 
-ARCHIMEDES brings everything together in one secure platform—data, governance, and analysis tools—so researchers can work more efficiently and collaboratively.
+ARCHIMEDES brings **everything together** in one secure platform—data, governance, and analysis tools—so researchers can work more efficiently and collaboratively.
 
 It helps you:
 
