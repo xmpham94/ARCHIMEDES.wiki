@@ -37,7 +37,7 @@ By simplifying how health data is accessed and used, ARCHIMEDES helps researcher
 
 ## What types of data are hosted? 🧬
 
-[ARCHIMEDES](https://www.archimedesdata.ca/ hosts curated multi-modal health research data, including behavioural, imaging, wearable,  omics data (genomics, proteomics, transcriptomics, metabolomics, etc.) and biomaterials data, from both human research participants and non-human research data (i.e., pre-clinical data). 
+[ARCHIMEDES](https://www.archimedesdata.ca/) hosts curated multi-modal health research data, including behavioural, imaging, wearable,  omics data (genomics, proteomics, transcriptomics, metabolomics, etc.) and biomaterials data, from both human research participants and non-human research data (i.e., pre-clinical data). 
 
 ## How can a user access data hosted on ARCHIMEDES? 🔐
 
