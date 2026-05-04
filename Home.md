@@ -10,7 +10,7 @@ More information can be found in our [FAQ](https://www.archimedesdata.ca/frequen
 
 ## What is ARCHIMEDES?  
 
-ARCHIMEDES (Advanced Research Collaboration for Health Integration, Medical Exploration, and Data Synthesis) is a platform that enables researchers to store, manage, share, and access highly-structured health-related research data. It also provides a High-Performance Computing (HPC) environment, through which users can analyze ARCHIMEDES data. 
+ARCHIMEDES (**A**dvanced **R**esearch **C**ollaboration for **H**ealth **I**ntegration, **MED**ical **E**xploration, and data **S**ynthesis) is a platform that enables researchers to store, manage, share, and access highly-structured health-related research data. It also provides a High-Performance Computing (HPC) environment, through which users can analyze ARCHIMEDES data. 
 
 ARCHIMEDES hosts curated multi-modal health research data, including behavioural, imaging, wearable, and biomaterials data, from both human research participants and non-human research data (i.e., pre-clinical data). 
 
