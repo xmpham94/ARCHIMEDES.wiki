@@ -42,7 +42,7 @@ By simplifying how health data is accessed and used, ARCHIMEDES helps researcher
 ## How can you access data hosted on ARCHIMEDES? 🔐
 
 `ARCHIMEDES has a flexible user-centric data governance structure, enabling Data Contributors to select the tier of data governance.`
-`REEDIT`
+`REEDIT`  
 ARCHIMEDES uses a flexible governance system that allows data contributors to decide how their datasets are shared and accessed.  
 Data on ARCHIMEDES is presently shared through two tiers:  
 
