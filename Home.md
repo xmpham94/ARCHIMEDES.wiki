@@ -5,8 +5,10 @@
 
 ## Who is this document for?
 
-This document is intended for users looking to get started with using [ARCHIMEDES](https://www.archimedesdata.ca/). It offers step-by-step guidance on data access, account creation, data transfer, data release, and searching and processing data in ARCHIMEDES. 
-More information can be found in our [FAQ](https://www.archimedesdata.ca/frequently-asked-questions/), or you can refer to our complete [Ethics and Data Governance Framework](https://www.archimedesdata.ca/wp-content/uploads/2026/01/ARCHIMEDES-Ethics-and-Data-Governance-Framework_Version-1_January-2026-1.pdf).
+`This document is intended for users looking to get started with using [ARCHIMEDES](https://www.archimedesdata.ca/). It offers step-by-step guidance on data access, account creation, data transfer, data release, and searching and processing data in ARCHIMEDES. `
+`More information can be found in our [FAQ](https://www.archimedesdata.ca/frequently-asked-questions/), or you can refer to our complete [Ethics and Data Governance Framework](https://www.archimedesdata.ca/wp-content/uploads/2026/01/ARCHIMEDES-Ethics-and-Data-Governance-Framework_Version-1_January-2026-1.pdf).`
+
+`REEDITED:`
 
 This guide is intended for users getting started with [ARCHIMEDES](https://www.archimedesdata.ca/). It provides step-by-step instructions on account creation, data access, data transfer, data release, and how to search and analyze data within the platform.
 
