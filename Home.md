@@ -8,6 +8,10 @@
 This document is intended for users looking to get started with using [ARCHIMEDES](https://www.archimedesdata.ca/). It offers step-by-step guidance on data access, account creation, data transfer, data release, and searching and processing data in ARCHIMEDES. 
 More information can be found in our [FAQ](https://www.archimedesdata.ca/frequently-asked-questions/), or you can refer to our complete [Ethics and Data Governance Framework](https://www.archimedesdata.ca/wp-content/uploads/2026/01/ARCHIMEDES-Ethics-and-Data-Governance-Framework_Version-1_January-2026-1.pdf).
 
+This guide is intended for users getting started with ARCHIMEDES. It provides step-by-step instructions on account creation, data access, data transfer, data release, and how to search and analyze data within the platform.
+
+For more details, refer to the [FAQ](https://www.archimedesdata.ca/frequently-asked-questions/) or [Ethics and Data Governance Framework](https://www.archimedesdata.ca/wp-content/uploads/2026/01/ARCHIMEDES-Ethics-and-Data-Governance-Framework_Version-1_January-2026-1.pdf).
+
 ## What is ARCHIMEDES?  
 
 ARCHIMEDES (**A**dvanced **R**esearch **C**ollaboration for **H**ealth **I**ntegration, **MED**ical **E**xploration, and data **S**ynthesis) is a platform that enables researchers to store, manage, share, and access highly-structured health-related research data. It also provides a High-Performance Computing (HPC) environment, through which users can analyze ARCHIMEDES data. 
