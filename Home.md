@@ -28,16 +28,16 @@ ARCHIMEDES brings everything together in one secure platform—data, governance,
 
 It helps you:
 
-Access curated, multi-modal health datasets in one place
-Analyze data securely within an integrated HPC environment
-Reduce technical and administrative barriers to research
-Improve reproducibility and collaboration across teams
+🧬 Access curated, multi-modal health datasets in one place
+⚙️ Analyze data securely within an integrated HPC environment
+🔐 Reduce technical and administrative barriers to research
+🤝 Improve reproducibility and collaboration across teams
 
 By simplifying how health data is accessed and used, ARCHIMEDES helps researchers focus on what matters most: generating meaningful, impactful scientific discoveries.
 
 ## What types of data are hosted? 🧬
 
-ARCHIMEDES hosts curated multi-modal health research data, including behavioural, imaging, wearable,  omics data (genomics, proteomics, transcriptomics, metabolomics, etc.) and biomaterials data, from both human research participants and non-human research data (i.e., pre-clinical data). 
+[ARCHIMEDES](https://www.archimedesdata.ca/ hosts curated multi-modal health research data, including behavioural, imaging, wearable,  omics data (genomics, proteomics, transcriptomics, metabolomics, etc.) and biomaterials data, from both human research participants and non-human research data (i.e., pre-clinical data). 
 
 ## How can a user access data hosted on ARCHIMEDES? 🔐
 
