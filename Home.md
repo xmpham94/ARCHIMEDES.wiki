@@ -17,11 +17,13 @@ All data available on ARCHIMEDES are [coded and/or de-identified](https://archim
 
 ## Why use ARCHIMEDES? 🤝
 
-Health research is often slowed down by scattered data, complex infrastructure, and limited access to high-quality datasets.
+Health research is often slowed down by fragmented data sources, complex infrastructure, and limited access to high-quality datasets.
 
-ARCHIMEDES brings **everything together** in one secure platform—data, governance, and analysis tools—so researchers can work more efficiently and collaboratively.
+➡️ ARCHIMEDES brings **everything together** in one secure platform—data, governance, and analysis tools—so researchers can work more efficiently and collaboratively.  
 
-It helps you:
+➡️ This integrated environment reduces the time and effort spent on data management and technical setup, allowing researchers to focus on analysis and discovery.
+
+Within ARCHIMEDES, you can:
 
 🧬 Access curated, multi-modal health datasets in one place  
 ⚙️ Analyze data securely within an integrated HPC environment  
@@ -29,7 +31,8 @@ It helps you:
 🤝 Improve reproducibility and collaboration across teams  
 
 By simplifying how health data is accessed and used, ARCHIMEDES enables you to focus on advancing research and generating meaningful impact on health.
-
+  
+🧭 Our vision is to transform the Canadian health data landscape by building a bilingual national platform for the curation and reuse of health-related research data. ARCHIMEDES provides secure and flexible access to health data, enabling collaboration and innovation at a national scale.
 ## What types of data are hosted? 🧬
 
 [ARCHIMEDES](https://www.archimedesdata.ca/) hosts curated multi-modal health research data, including behavioural, imaging, wearable,  omics data (genomics, proteomics, transcriptomics, metabolomics, etc.) and biomaterials data, from both human research participants and non-human research data (i.e., pre-clinical data). 
