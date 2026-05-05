@@ -66,7 +66,7 @@ The schematic below illustrates the platform’s structure and capabilities.
 
 `image to be udapted`
 
-_Figure 1. Schematic outlining ARCHIMEDES technical structure_
+_Figure 1. ARCHIMEDES platform overview: structure and capabilities_
 
 # Table of Contents
 
