@@ -32,7 +32,7 @@ Within [ARCHIMEDES](https://www.archimedesdata.ca/), you can:
 
 By simplifying how health data is accessed and used, ARCHIMEDES enables you to focus on advancing research and generating meaningful impact on health.
   
-🧭 Our vision is to transform the Canadian health data landscape by building a bilingual national platform for the curation and reuse of health-related research data. [ARCHIMEDES](https://www.archimedesdata.ca/) provides secure and flexible access to health data, enabling collaboration and innovation at a national scale.  
+🧭 Our vision is to transform the Canadian health data landscape by building a bilingual national platform for the curation and reuse of health-related research data.[ARCHIMEDES](https://www.archimedesdata.ca/) provides secure and flexible access to health data, enabling collaboration and innovation at a national scale.  
   
 ## What types of data are hosted? 🧬
 
