@@ -1,4 +1,8 @@
-In this section, we’ll walk you through how to navigate the ARCHIMEDES Data Portal through the following features.
+In this section, we’ll introduce the main features that help you navigate the platform quickly and easily.  
+  
+ARCHIMEDES is organized into sections accessible from the top menu. Hovering over a menu item reveals its subsections, and you can return to the Dashboard at any time by clicking ARCHIMEDES home icon. If you ever feel unsure about a feature, you can click the question mark icon to access Help Text for guidance.
+
+We’ll cover the Dashboard, Navigation Path, Help Text, and Data Tables.
 
 #### ➡️ 2.1. [[Dashboard 📊]]  
 
