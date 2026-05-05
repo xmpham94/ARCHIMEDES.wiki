@@ -19,7 +19,7 @@ All data available on ARCHIMEDES are [coded and/or de-identified](https://archim
 
 Health research is often slowed down by fragmented data sources, complex infrastructure, and limited access to high-quality datasets.
 
-➡️ ARCHIMEDES brings **everything together** in one secure platform—data, governance, and analysis tools—so researchers can work more efficiently and collaboratively.  
+➡️ [ARCHIMEDES](https://www.archimedesdata.ca/) brings **everything together** in one secure platform—data, governance, and analysis tools—so researchers can work more efficiently and collaboratively.  
 
 ➡️ This integrated environment reduces the time and effort spent on data management and technical setup, allowing researchers to focus on analysis and discovery.
 
@@ -55,7 +55,7 @@ A third tier, **Registered Data Access**, will be available for ARCHIMEDES users
 
 ## How does ARCHIMEDES work? ⚙️
 
-ARCHIMEDES supports multiple data types that can be ingested and harmonized within the platform. Once available, data can be securely accessed and analyzed using integrated tools for processing, data analysis, and visualization.  
+[ARCHIMEDES](https://www.archimedesdata.ca/) supports multiple data types that can be ingested and harmonized within the platform. Once available, data can be securely accessed and analyzed using integrated tools for processing, data analysis, and visualization.  
   
 ➡️ The platform also provides a High-Performance Computing (HPC) environment, allowing users to perform analyses without requiring external infrastructure.  
     
