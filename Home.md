@@ -40,7 +40,7 @@ By simplifying how health data is accessed and used, ARCHIMEDES enables you to f
 
 ## How can you access data? 🔐
 
-ARCHIMEDES uses a flexible access system that allows data contributors to decide how their datasets are shared and accessed.
+[ARCHIMEDES](https://www.archimedesdata.ca/) uses a flexible access system that allows data contributors to decide how their datasets are shared and accessed.
 Data on ARCHIMEDES is presently shared through two tiers:  
 
 **1. Controlled Access 🔒**  
