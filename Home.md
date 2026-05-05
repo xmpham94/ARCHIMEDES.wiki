@@ -23,7 +23,7 @@ Health research is often slowed down by fragmented data sources, complex infrast
 
 ➡️ This integrated environment reduces the time and effort spent on data management and technical setup, allowing researchers to focus on analysis and discovery.
 
-Within ARCHIMEDES, you can:
+Within [ARCHIMEDES](https://www.archimedesdata.ca/), you can:
 
 🧬 Access curated, multi-modal health datasets in one place  
 ⚙️ Analyze data securely within an integrated HPC environment  
