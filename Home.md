@@ -16,7 +16,7 @@ For more information, refer to the [FAQ](https://www.archimedesdata.ca/frequentl
 
 ## What is ARCHIMEDES? 🧬  
 
-ARCHIMEDES (**A**dvanced **R**esearch **C**ollaboration for **H**ealth **I**ntegration, **MED**ical **E**xploration, and data **S**ynthesis) is a platform that enables researchers to store, manage, share, and access highly-structured health-related research data. It also provides a High-Performance Computing (HPC) environment, through which users can analyze ARCHIMEDES data. 
+[ARCHIMEDES](https://www.archimedesdata.ca/) (**A**dvanced **R**esearch **C**ollaboration for **H**ealth **I**ntegration, **MED**ical **E**xploration, and data **S**ynthesis) is a platform that enables researchers to store, manage, share, and access highly-structured health-related research data. It also provides a High-Performance Computing (HPC) environment, through which users can analyze ARCHIMEDES data. 
 
 All data available on ARCHIMEDES are [coded and/or de-identified](https://archimedesdata.ca/resources/data-de-identification/) prior to upload to ensure privacy and compliance.
 
