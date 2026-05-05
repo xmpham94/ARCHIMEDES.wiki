@@ -49,7 +49,7 @@ Data on ARCHIMEDES is presently shared through two tiers:
 ℹ️: **DARs can only be submitted by Principal Investigators (PI)**
 
 **2. Open Access 🔓**  
-➡️ Data is made openly available through ARCHIMEDES, on a public website that anyone can access. To use Open Access data, Open Access Users must first agree to a Terms of Use that requires them to use data exclusively for research purposes, to respect the applicable ethical and legal restrictions on data use, and to adhere to other applicable governance commitments.
+➡️ Data is made openly available through [ARCHIMEDES](https://www.archimedesdata.ca/), on a public website that anyone can access. To use Open Access data, Open Access Users must first agree to a Terms of Use that requires them to use data exclusively for research purposes, to respect the applicable ethical and legal restrictions on data use, and to adhere to other applicable governance commitments.
 
 A third tier, **Registered Data Access**, will be available for ARCHIMEDES users in the next phase of the platform’s development.
 
