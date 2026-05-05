@@ -33,7 +33,7 @@ It helps you:
 🔐 Reduce technical and administrative barriers to research  
 🤝 Improve reproducibility and collaboration across teams  
 
-By simplifying how health data is accessed and used, ARCHIMEDES helps researchers focus on what matters most: generating meaningful, impactful scientific discoveries.
+By simplifying how health data is accessed and used, ARCHIMEDES enables you to focus on advancing research and generating meaningful impact on health.
 
 ## What types of data are hosted? 🧬
 
