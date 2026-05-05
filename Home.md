@@ -32,12 +32,13 @@ Within ARCHIMEDES, you can:
 
 By simplifying how health data is accessed and used, ARCHIMEDES enables you to focus on advancing research and generating meaningful impact on health.
   
-🧭 Our vision is to transform the Canadian health data landscape by building a bilingual national platform for the curation and reuse of health-related research data. ARCHIMEDES provides secure and flexible access to health data, enabling collaboration and innovation at a national scale.
+🧭 Our vision is to transform the Canadian health data landscape by building a bilingual national platform for the curation and reuse of health-related research data. ARCHIMEDES provides secure and flexible access to health data, enabling collaboration and innovation at a national scale.  
+  
 ## What types of data are hosted? 🧬
 
 [ARCHIMEDES](https://www.archimedesdata.ca/) hosts curated multi-modal health research data, including behavioural, imaging, wearable,  omics data (genomics, proteomics, transcriptomics, metabolomics, etc.) and biomaterials data, from both human research participants and non-human research data (i.e., pre-clinical data). 
 
-## How can you access data hosted on ARCHIMEDES? 🔐
+## How can you access data? 🔐
 
 ARCHIMEDES uses a flexible access system that allows data contributors to decide how their datasets are shared and accessed.
 Data on ARCHIMEDES is presently shared through two tiers:  
