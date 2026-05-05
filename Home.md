@@ -60,7 +60,7 @@ ARCHIMEDES supports multiple data types that can be ingested and harmonized with
   
 ➡️ The platform also provides a High-Performance Computing (HPC) environment, allowing users to perform analyses without requiring external infrastructure.  
     
-The schematic below outlines illustrates the platform’s structure and capabilities.  
+The schematic below illustrates the platform’s structure and capabilities.
   
 <p align="center"><kbd><img width="713" height="443" alt="image" src="https://github.com/user-attachments/assets/2e666d10-70e6-42e6-ba32-62a12edb3297" /><kbd/></p>
 
