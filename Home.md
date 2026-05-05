@@ -59,10 +59,7 @@ A third tier, **Registered Data Access**, will be available for ARCHIMEDES users
 ARCHIMEDES supports multiple data types that can be ingested and harmonized within the platform. Once available, data can be securely accessed and analyzed using integrated tools for processing, data analysis, and visualization.  
   
 ➡️ The platform also provides a High-Performance Computing (HPC) environment, allowing users to perform analyses without requiring external infrastructure.  
-  
-`Reedited - first version below`
-`the overall structure and technical capabilities of ARCHIMEDES. Many different data types can be ingested into the platform. Once ingested, the data can be harmonized and federated through the data management platform. In addition, users have access to many different tools to aid with their analytical needs. This includes tools for data processing, biostatistical analyses, visualization, and more.`
-  
+    
 The schematic below outlines illustrates the platform’s structure and capabilities.  
   
 <p align="center"><kbd><img width="713" height="443" alt="image" src="https://github.com/user-attachments/assets/2e666d10-70e6-42e6-ba32-62a12edb3297" /><kbd/></p>
