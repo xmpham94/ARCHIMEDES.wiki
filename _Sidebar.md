@@ -45,13 +45,13 @@
 
 ---
 
-➡️ **5. [[How to search for data in ARCHIMEDES 🔍]]**  
-↳ **5.1.** [[The Advanced Data Explorer process]]  
+➡️ **5. [[How to search for data in ARCHIMEDES]]**  
+↳ **5.1.** [[The Advanced Data Explorer process 🔍]]  
 
 ---
 
-➡️ **6. [[ARCHIMEDES processing tools ⚙️]]**  
-↳ **6.1.** [[How to process data in ARCHIMEDES 🛠️]]
+➡️ **6. [[ARCHIMEDES processing tools]]**  
+↳ **6.1.** [[How to process data in ARCHIMEDES ⚙️]]
 
 
 ➡️ **7. [[Data curation]]**  
