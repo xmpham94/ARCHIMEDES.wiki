@@ -6,13 +6,13 @@ This section outlines the key processes for contributing data to and accessing t
 
 ---
 
-#### ➡️ 1.2. [[Account Creation  👤]]  
+#### ➡️ 1.2. [[Account Creation 👤]]  
 ↳ **1.2.1.** [[How to create an account as a Principal Investigator]]  
 ↳ **1.2.2.** [[Getting access as a non‐Principal Investigator]]
 
 ---
 
-#### ➡️ 1.3. [[How to create a new project and contribute data to ARCHIMEDES?]]
+#### ➡️ 1.3. [[How to create a new project and contribute data to ARCHIMEDES? ➕]]
 ↳ **1.3.1.** [[How to submit a Data Contribution Form (DCF)?]]  
 ↳ **1.3.2.** [[How to create a new project?]]
    
