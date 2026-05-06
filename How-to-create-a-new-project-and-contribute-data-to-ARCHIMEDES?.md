@@ -4,6 +4,6 @@ There are two main steps to create a new project, submit a Data Contribution For
 
 #### ➡️ 1.3.1. [[How to submit a Data Contribution Form (DCF)?]]
 
-#### ➡️ 1.3.2. [[How to create a new project in ARCHIMEDES?]]
+#### ➡️ 1.3.2. [[How to create a new project?]]
    
 
