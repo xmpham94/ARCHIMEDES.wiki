@@ -23,10 +23,17 @@
 ---
 
 ➡️ **3. [[Transferring data to ARCHIMEDES]]**  
-↳ **3.1.** [[Small Datasets 🟢]]   
-↳ **3.2.** [[Large Datasets 🔵]]   
+↳ **3.1.** [[Small Datasets 🟢]]
+ ↳ 3.1.1. 🖼️ Image uploader
+ ↳ 3.1.2. 🛠️ Instrument Manager
+ ↳ 3.1.3. Electrophysiology   
+↳ **3.2.** [[Large Datasets 🔵]]
+ ↳ 3.2.1. 📦 Data preparation
+ ↳ 3.2.2. 🚀 How to use ARCHIMEDES to transfer large datasets   
 ↳ **3.3.** [[Custom Assisted Transfer 🛠️]]   
 ↳ **3.4.** [[Example Workflows 💡]]
+ ↳ 3.4.1. ❤️ Cardio-Neuro-Mind Data Platform (CNMDP)
+ ↳ 3.4.2. 🏥 University of Ottawa Heart Institute (UOHI)
 
 ---
 
