@@ -6,7 +6,7 @@
  ↳ 1.1.1.  [[DCA (Data Contribution Agreement)]]  
  ↳ 1.1.2.  [[Data Access Committee (DAC) and Data Access Compliance Office (DACO)]]      
 ↳ **1.2.** [[Account creation]]   
- ↳ 1.2.1.  [[How to create an account as a Principal Investigator]]    
+ ↳ 1.2.1.  [[How to create an account as a Principal Investigator 👤]]    
  ↳ 1.2.2.  [[Getting access as a non‐Principal Investigator 🔑]]     
 ↳ **1.3.** [[How to create a new project and contribute data to ARCHIMEDES?]]      
  ↳ 1.3.1.  [[How to submit a Data Contribution Form (DCF)?]]    
