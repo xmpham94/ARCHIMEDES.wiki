@@ -39,8 +39,8 @@
 
 ➡️ **4. [[Data Access]]**  `page in progress`    
 ↳ **4.1.** [[Open Access 🔓]]    
-↳ **4.2.** [[Controlled Access 🔒]]  
- ↳ 4.2.1. [[Accessing Controlled Access Data]]
+↳ **4.2.** [[Controlled Access 🔒]]    
+ ↳ 4.2.1. [[Accessing Controlled Access Data]]  
  ↳ 4.2.2. [[Data Access Agreement]]   
 
 ---
