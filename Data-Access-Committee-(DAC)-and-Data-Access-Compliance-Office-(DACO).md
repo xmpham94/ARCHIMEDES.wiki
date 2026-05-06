@@ -14,7 +14,7 @@ If you are a Principal Investigator, please visit this page:
 * ➡️ [[How to create an account in ARCHIMEDES as a Principal Investigator 👤]]
 
 Once your account is created, please go to:
-* ➡️ [[How to submit a Data Contribution Form? 📝]]
+* ➡️ [[How to submit a Data Contribution Form (DCF)? 📝]]
 
 If you are a not a Principal Investigator, please go to:
 * ➡️ [[Getting access to ARCHIMEDES as a non‐Principal Investigator user 🔑]]
