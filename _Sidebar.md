@@ -32,8 +32,8 @@
  ↳ 3.2.2. [[How to transfer large datasets]]     
 ↳ **3.3.** [[Custom Assisted Transfer 🛠️]]     
 ↳ **3.4.** [[Example Workflows 💡]]  
- ↳ 3.4.1. [[❤️ Cardio-Neuro-Mind Data Platform (CNMDP)]]  
- ↳ 3.4.2. [[🏥 University of Ottawa Heart Institute (UOHI)]]  
+ ↳ 3.4.1. [[Cardio-Neuro-Mind Data Platform (CNMDP)]]  
+ ↳ 3.4.2. [[University of Ottawa Heart Institute (UOHI)]]  
 
 ---
 
