@@ -4,4 +4,4 @@ In this section, we will guide you step by step on how to set-up an ARCHIMEDES a
 
 #### ➡️ 1.2.1. [[How to create an account as a Principal Investigator 👤]]
 
-#### ➡️ 1.2.2. [[Getting access as a non‐Principal Investigator user 🔑]]
+#### ➡️ 1.2.2. [[Getting access as a non‐Principal Investigator 🔑]]
