@@ -15,8 +15,8 @@ The sections below outline the recommended workflows and tools for each type of 
 ---
 
 #### ➡️ 3.2. [[Large Datasets 🔵]]    
-↳ **3.2.1.** [[Data preparation 📦]]  
-↳ **3.2.2.** [[How to transfer large datasets 🚀]]
+↳ **3.2.1.** [[Data preparation]]  
+↳ **3.2.2.** [[Transfer large datasets]]
 
 ---
  
