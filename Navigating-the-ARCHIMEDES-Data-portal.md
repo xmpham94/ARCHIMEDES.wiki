@@ -6,6 +6,10 @@ We’ll cover the Dashboard, Navigation Path, Help Text, and Data Tables.
 
 #### ➡️ 2.1. [[Dashboard 📊]]  
 
+<a href="Dashboard-%F0%9F%93%8A" target="_blank">
+[[Dashboard 📊]]
+</a>
+
 #### ➡️ 2.2. [[Navigation path 🧭]]  
 
 #### ➡️ 2.3. [[Help Text ❓]]  
