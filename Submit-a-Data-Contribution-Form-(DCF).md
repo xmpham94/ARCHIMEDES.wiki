@@ -52,4 +52,4 @@ For your reference, a non-fillable version of the form is available for your ref
 
 ➡️  Once the DCF is approved by the DACO, proceed to the next step.
 
-➡️ **Next step**: [[How to create a new project in ARCHIMEDES? ➕]]
+➡️ **Next step**: [[Create a new project]]
