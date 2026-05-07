@@ -62,7 +62,9 @@ A third tier, **Registered Data Access**, will be available for ARCHIMEDES users
     
 The schematic below illustrates the platform’s structure and capabilities.
   
-<p align="center"><kbd><img width="713" height="443" alt="image" src="https://github.com/user-attachments/assets/2e666d10-70e6-42e6-ba32-62a12edb3297" /><kbd/></p>
+<p align="center"><kbd>
+<img width="970" height="920" alt="_ARCHIMEDES - Data Flow - Start to Finish Lite Schematic (Revised-Dec 2025-Royal box removed)" src="https://github.com/user-attachments/assets/f0deaf43-1931-44fc-abdb-1b7bac1948c0" />
+<kbd/></p>
 
 `image to be udapted`
 
