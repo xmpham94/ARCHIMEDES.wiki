@@ -6,11 +6,11 @@
  ↳ 1.1.1.  [[DCA (Data Contribution Agreement)]]  
  ↳ 1.1.2.  [[Data Access Committee (DAC) and Data Access Compliance Office (DACO)]]      
 ↳ **1.2.** [[Account creation 👤]]   
- ↳ 1.2.1.  [[How to create an account as a Principal Investigator]]    
+ ↳ 1.2.1.  [[Create an account as a Principal Investigator]]    
  ↳ 1.2.2.  [[Get access as a non‐Principal Investigator]]     
-↳ **1.3.** [[How to create a new project and contribute data? ➕]]      
- ↳ 1.3.1.  [[How to submit a Data Contribution Form (DCF)?]]    
- ↳ 1.3.2.  [[How to create a new project?]]    
+↳ **1.3.** [[Create a new project and contribute data? ➕]]      
+ ↳ 1.3.1.  [[Submit a Data Contribution Form (DCF)?]]    
+ ↳ 1.3.2.  [[Create a new project?]]    
 
 ---
 
@@ -29,7 +29,7 @@
  ↳ 3.1.3. [[Electrophysiology]]     
 ↳ **3.2.** [[Large Datasets 🔵]]  
  ↳ 3.2.1. [[Data preparation]]  
- ↳ 3.2.2. [[How to transfer large datasets]]     
+ ↳ 3.2.2. [[Transfer large datasets]]     
 ↳ **3.3.** [[Custom Assisted Transfer 🛠️]]     
 ↳ **3.4.** [[Example Workflows 💡]]  
  ↳ 3.4.1. [[Cardio-Neuro-Mind Data Platform (CNMDP)]]  
@@ -45,13 +45,13 @@
 
 ---
 
-➡️ **5. [[How to search for data in ARCHIMEDES]]**  
+➡️ **5. [[Search data in ARCHIMEDES]]**  
 ↳ **5.1.** [[The Advanced Data Explorer process 🔍]]  
 
 ---
 
 ➡️ **6. [[ARCHIMEDES processing tools]]**  
-↳ **6.1.** [[How to process data in ARCHIMEDES ⚙️]]
+↳ **6.1.** [[Process data ⚙️]]
 
 
 ➡️ **7. [[Data curation]]**  
