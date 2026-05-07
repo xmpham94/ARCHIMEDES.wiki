@@ -6,7 +6,7 @@
 ↳ **1.2.** [[Account creation 👤]]   
  ↳ 1.2.1.  [[Create an account as a Principal Investigator]]    
  ↳ 1.2.2.  [[Get access as a non‐Principal Investigator]]     
-↳ **1.3.** [[Create a new project and contribute data? ➕]]      
+↳ **1.3.** [[Create a new project and contribute data ➕]]      
  ↳ 1.3.1.  [[Submit a Data Contribution Form (DCF)]]    
  ↳ 1.3.2.  [[Create a new project]]    
 
