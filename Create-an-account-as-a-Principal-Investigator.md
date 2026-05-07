@@ -22,4 +22,4 @@
 
 ➡️**Next step**: [[Create a new project and contribute data ➕]]
 
-➡️**What if you are not a PI**: [[Get access as a non‐Principal Investigator]]
+➡️**What if you are not a Principal Investigator**: [[Get access as a non‐Principal Investigator]]
