@@ -2,6 +2,6 @@ Creating an [ARCHIMEDES](https://www.archimedesdata.ca/) account will allow you 
 
 In this section, we will guide you step by step on how to set-up an ARCHIMEDES account to access the platform.
 
-#### ➡️ 1.2.1. [[How to create an account as a Principal Investigator]]
+#### ➡️ 1.2.1. [[Create an account as a Principal Investigator]]
 
 #### ➡️ 1.2.2. [[Get access as a non‐Principal Investigator]]
