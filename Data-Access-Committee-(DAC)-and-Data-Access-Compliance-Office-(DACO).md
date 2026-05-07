@@ -14,7 +14,7 @@ If you are a Principal Investigator, please visit this page:
 * ➡️ [[Create an account as a Principal Investigator]]
 
 Once your account is created, please go to:
-* ➡️ [[Submit a Data Contribution Form (DCF)]]
+* ➡️ [[Create a new project and contribute data ➕]]
 
 If you are a not a Principal Investigator, please go to:
 * ➡️ [[Get access as a non‐Principal Investigator]]
