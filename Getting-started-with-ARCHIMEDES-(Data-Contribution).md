@@ -7,8 +7,8 @@ This section outlines the key processes for contributing data to and accessing t
 ---
 
 #### ➡️ 1.2. [[Account Creation 👤]]  
-↳ **1.2.1.** [[How to create an account as a Principal Investigator]]  
-↳ **1.2.2.** [[Getting access as a non‐Principal Investigator]]
+↳ **1.2.1.** [[Create an account as a Principal Investigator]]  
+↳ **1.2.2.** [[Get access as a non‐Principal Investigator]]
 
 ---
 
