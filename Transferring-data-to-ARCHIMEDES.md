@@ -9,8 +9,8 @@ The data transfer will fall into three categories:
 The sections below outline the recommended workflows and tools for each type of data transfer. Examples are provided at the end.
 
 #### ➡️ 3.1. [[Small Datasets 🟢]]  
-↳ **3.1.1.** [[🖼️ Image uploader]]  
-↳ **3.1.2.** [[🛠️ Instrument Manager]]  
+↳ **3.1.1.** [[Image uploader]]  
+↳ **3.1.2.** [[Instrument Manager]]  
 
 ---
 
