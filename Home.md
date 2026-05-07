@@ -66,8 +66,6 @@ The schematic below illustrates the platform’s structure and capabilities.
 <img width="970" height="" alt="_ARCHIMEDES - Data Flow - Start to Finish Lite Schematic (Revised-Dec 2025-Royal box removed)" src="https://github.com/user-attachments/assets/f0deaf43-1931-44fc-abdb-1b7bac1948c0" />
 <kbd/></p>
 
-`image to be udapted`
-
 _Figure 1. ARCHIMEDES platform overview: structure and capabilities_
 
 
