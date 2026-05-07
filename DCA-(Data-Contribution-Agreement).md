@@ -15,13 +15,13 @@ Before proceeding, users must confirm that all contributed data will be handled 
 
 ➡️ What Happens Next? 🔍  
 If you are a Principal Investigator, please visit this page:
-* ➡️ [[How to create an account in ARCHIMEDES as a Principal Investigator 👤]]
+* ➡️ [[Create an account in ARCHIMEDES as a Principal Investigator]]
 
 Once your account is created, please go to:
-* ➡️ [[How to create a new project and contribute data to ARCHIMEDES?]]
+* ➡️ [[Create a new project and contribute data]]
 
 If you are a not a Principal Investigator, please go to:
-* ➡️ [[Getting access to ARCHIMEDES as a non‐Principal Investigator user 🔑]]
+* ➡️ [[Get access as a non‐Principal Investigator]]
 
 
    
