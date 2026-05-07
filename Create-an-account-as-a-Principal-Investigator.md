@@ -20,6 +20,6 @@
 * If your institution already has a DCA, the ARCHIMEDES team will provide instructions on activating your account.  
 * If your institution does not yet have a DCA, the ARCHIMEDES team will work with your institution's legal signing authority to establish one before your account can be approved. 
 
-➡️**Next step**: [[How to create a new project and contribute data to ARCHIMEDES?]]
+➡️**Next step**: [[Create a new project and contribute data ➕]]
 
-➡️**What if you are not a PI**: [[Getting access to ARCHIMEDES as a non‐Principal Investigator user 🔑]]
+➡️**What if you are not a PI**: [[Get access as a non‐Principal Investigator]]
