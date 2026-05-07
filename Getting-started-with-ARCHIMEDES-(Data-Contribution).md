@@ -12,7 +12,7 @@ This section outlines the key processes for contributing data to and accessing t
 
 ---
 
-#### ➡️ 1.3. [[Create a new project and contribute data to ARCHIMEDES ➕]]
+#### ➡️ 1.3. [[Create a new project and contribute data ➕]]
 ↳ **1.3.1.** [[Submit a Data Contribution Form (DCF)]]  
 ↳ **1.3.2.** [[Create a new project]]
    
