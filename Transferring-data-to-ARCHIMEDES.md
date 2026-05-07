@@ -25,5 +25,5 @@ The sections below outline the recommended workflows and tools for each type of 
 ---
 
 #### ➡️ 3.4. [[Example Workflows 💡]]  
-↳ **3.4.1.** [[Cardio-Neuro-Mind Data Platform (CNMDP) ❤️]]  
-↳ **3.4.2.** [[University of Ottawa Heart Institute (UOHI) 🏥]]
+↳ **3.4.1.** [[Cardio-Neuro-Mind Data Platform (CNMDP)]]  
+↳ **3.4.2.** [[University of Ottawa Heart Institute (UOHI)]]
