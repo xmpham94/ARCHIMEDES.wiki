@@ -1,7 +1,7 @@
 
 ## Table of Contents
 
-➡️ **1. [[Getting started (with Data Contribution)]]**  
+➡️ **1. [[Getting started with ARCHIMEDES (Data Contribution)]]**  
 ↳ **1.1.** [[Establish a Data Contribution Agreement (DCA) 📄]]  
  ↳ 1.1.1.  [[DCA (Data Contribution Agreement)]]  
  ↳ 1.1.2.  [[Data Access Committee (DAC) and Data Access Compliance Office (DACO)]]      
