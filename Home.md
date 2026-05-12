@@ -44,12 +44,14 @@ By simplifying how health data is accessed and used, [ARCHIMEDES](https://www.ar
 Data on ARCHIMEDES is presently shared through two tiers:  
 
 **1. Controlled Access 🔒**  
-➡️ Data is made available to authorized users that can request access by creating an account, and submitting a Data Access Request (DAR) for the user’s specific data of interest. This is reviewed by the Data Access Committee ( DAC), who verifies the applicant and approves the request. 
+➡️ Data are exclusively made available to Principal Investigators (PIs) and their Research Team, for an approved research purpose. Applicants must first obtain approval from the ARCHIMEDES Data Access Committee (DAC) and enter into a data access agreement. 
 
 ℹ️: **DARs can only be submitted by Principal Investigators (PI)**
 
 **2. Open Access 🔓**  
-➡️ Data is made openly available through [ARCHIMEDES](https://www.archimedesdata.ca/), on a public website that anyone can access. To use Open Access data, Open Access Users must first agree to a Terms of Use that requires them to use data exclusively for research purposes, to respect the applicable ethical and legal restrictions on data use, and to adhere to other applicable governance commitments.
+➡️ Data are made openly available to anyone through [ARCHIMEDES](https://www.archimedesdata.ca/), on a public website. In this first phase of ARCHIMEDES, only pre-clinical (i.e., non-human) data are available via Open Access. 
+
+  
 
 A third tier, **Registered Data Access**, will be available for ARCHIMEDES users in the next phase of the platform’s development.
 
