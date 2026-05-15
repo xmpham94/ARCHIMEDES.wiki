@@ -3,8 +3,8 @@ The Principal Investigator (PI) is responsible for preparing the data before sub
 ⚠️ Data submitted to ARCHIMEDES **must** comply with applicable privacy regulations and ethical approvals. 
 
 ➡️ At a **minimum**, all data must be **coded** and have the necessary permissions for sharing.  
-➡️ All **direct identifiers** (e.g. names, social insurance numbers) must be removed and replaced with a unique code prior to contribution.   
-➡️ Data can be shared if it is **de-identified** (or local equivalent). This requires that all direct identifiers and most indirect identifiers must be removed or transformed to reduce the risk of re-identification to a very low level, in accordance with recognized standards and applicable legal and ethical requirements. 
+➡️ All **direct identifiers** (e.g. names, social insurance numbers) are removed and replaced with a unique code, prior to contribution.   
+➡️ Data may be further **de-identified**, meaning that in addition to the direct identifiers removed 'coding', indirect identifiers are removed or transformed to reduce the risk of re-identification to a  low level, in accordance with recognized standards and applicable legal or ethical requirements.
   
 ⚠️ **Researchers are responsible for ensuring their data is prepared appropriately.**  
 ➡️ More information can be found in our [De Identification Resources Hub](https://www.archimedesdata.ca/resources/data-de-identification/). This includes structuring the data so it can be processed correctly by ARCHIMEDES (i.e., how the system organizes, validates, and imports data).
