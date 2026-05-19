@@ -24,7 +24,7 @@
 
 ➡️ **3. [[Transferring data to ARCHIMEDES]]**  
 ↳ **3.1.** [[Small Datasets 🟢]]  
- ↳ 3.1.1. [[Image uploader]]  
+ ↳ 3.1.1. [[BIDS uploader]]  
  ↳ 3.1.2. [[Instrument Manager]]  
  ↳ 3.1.3. [[Electrophysiology]]     
 ↳ **3.2.** [[Large Datasets 🔵]]  
