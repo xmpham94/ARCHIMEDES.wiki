@@ -1,5 +1,5 @@
 
-Transferring your data to ARCHIMEDES is a key step in preparing your project for secure storage, access, and analysis. Because each project has unique requirements, there is no single transfer method—approaches are adapted to fit your needs.
+~~Transferring your data to ARCHIMEDES is a key step in preparing your project for secure storage, access, and analysis. Because each project has unique requirements, there is no single transfer method—approaches are adapted to fit your needs.~~
 
 ⚠️ Data submitted to ARCHIMEDES **must** comply with applicable privacy regulations and ethical approvals. 
 
