@@ -1,3 +1,6 @@
+`This tool wont be available in the platform as of now (05/2026)`
+
+
 The image uploader feature allows you to upload DICOM files and browse past uploads.
 The files you see in this tab depend on your permissions, as well as the sites and projects you’re part of.
 * By default, if you have permission to upload scans, you’ll only see the files you’ve uploaded in the _Browse_ tab.
