@@ -23,7 +23,7 @@ The sections below outline the recommended workflows and tools for each type of 
 
 #### ➡️ 3.1. [[Small Datasets 🟢]]  
 ↳ **3.1.1.** [[BIDS Uploader]]  
-↳ **3.1.2.** [[Instrument Manager]]  
+↳ **3.1.2.** [[Instrument Manager]]
 
 ---
 
