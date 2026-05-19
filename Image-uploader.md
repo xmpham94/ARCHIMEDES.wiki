@@ -1,4 +1,4 @@
-`This tool wont be available in the platform as of now (05/2026)`
+`This tool wont be available in the platform as of now (05/2026) - only BIDS uploader that will be available under Tools`
 
 
 The image uploader feature allows you to upload DICOM files and browse past uploads.
