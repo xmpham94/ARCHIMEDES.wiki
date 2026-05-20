@@ -8,7 +8,7 @@
 ➡️ Data can be shared if it is **de-identified** (or local equivalent). This requires that all direct identifiers and most indirect identifiers must be removed or transformed to reduce the risk of re-identification to a very low level, in accordance with recognized standards and applicable legal and ethical requirements.
   
 ⚠️ **Researchers are responsible for ensuring their data is prepared appropriately.**  
-➡️ More information can be found in our [De Identification Resources Hub](https://www.archimedesdata.ca/resources/data-de-identification/) as well as [De-identification tutorial](https://github.com/ARCHIMEDES-Data). This includes structuring the data so it can be processed correctly by ARCHIMEDES (i.e., how the system organizes, validates, and imports data).
+➡️ For more information, please refer to the [De Identification Resources Hub](https://www.archimedesdata.ca/resources/data-de-identification/) and the[De-identification tutorial](https://github.com/ARCHIMEDES-Data). This includes structuring the data so it can be processed correctly by ARCHIMEDES (i.e., how the system organizes, validates, and imports data).
 
 💡**Tip**: Health data may contain direct identifiers (e.g., names, health card numbers, exact addresses), indirect identifiers (e.g., date of birth, postal code, rare diagnoses), or embedded identifiers (e.g., metadata in imaging files or text within images). These elements must be carefully reviewed and either removed or modified to protect privacy.  
   
