@@ -10,7 +10,8 @@ Data submitted to ARCHIMEDES must comply with applicable privacy regulations and
 
 The following section outlines the process for transferring data to ARCHIMEDES through UOHI. The workflow involves coordination between the Principal Investigator (PI), ARCHIMEDES, and UOHI teams to ensure data is securely reviewed, de-identified, and ingested.
 
-<p align="center"><img width="611" height="791" alt="image" src="https://github.com/user-attachments/assets/e33a5a48-3c2f-49af-858d-aa737e9a3d1e" /></kbd></p>
+<p align="center"><kbd><img width="816" height="1056" alt="Copy - ARCHIMEDES UOHI Data Transfer Workflow" src="https://github.com/user-attachments/assets/cfacb22c-de3c-4979-8b82-99eb5fbd0371" />
+></kbd></p>
 
 
 ➡️ **Step 1: Project Setup (PI) 👤**
