@@ -32,8 +32,8 @@ The following section outlines the process for transferring data to ARCHIMEDES t
 * Your data is reviewed and prepared to meet privacy requirements
 * De-identification is processed from the granted access  data storage location
 * Your data is reviewed by the appropriate team:
-* Imaging data → UOHI IT
-* Behavioral / clinical data/ non imaging data → UOHI Privacy Team
+  * Imaging data → UOHI IT
+  * Behavioral / clinical data/ non imaging data → UOHI Privacy Team
 * A final verification ensures all data is properly de-identified
 
 ➡️ **Step 4: Data Transfer & Ingestion in ARCHIMEDES 📤**
