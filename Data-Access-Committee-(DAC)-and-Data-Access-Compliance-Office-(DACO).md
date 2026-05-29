@@ -7,7 +7,7 @@ The DACO coordinates the DAC review of Data Access Requests and performs select 
 
 At this stage,  an account creation can only be completed by a Principal Investigator (PI). 
 
-More information can be found on the [FAQ](https://www.archimedesdata.ca/frequently-asked-questions/) and the [Ethics and Data Governance Framework](https://www.archimedesdata.ca/wp-content/uploads/2026/01/ARCHIMEDES-Ethics-and-Data-Governance-Framework_Version-1_January-2026-1.pdf).
+More information can be found on the [FAQ](https://www.archimedesdata.ca/frequently-asked-questions/) and the [Data Governance Framework](https://www.archimedesdata.ca/wp-content/uploads/2026/05/ARCHIMEDES-Data-Governance-Framework-V1-January-2026.pdf).
 
 ➡️ What Happens Next? 🔍  
 If you are a Principal Investigator, please visit this page:
