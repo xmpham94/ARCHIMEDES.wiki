@@ -44,7 +44,7 @@ By simplifying how health data is accessed and used, [ARCHIMEDES](https://www.ar
 Data on ARCHIMEDES is presently shared through two tiers:  
 
 **1. Controlled Access 🔒**  
-➡️ Data are exclusively made available to Principal Investigators (PIs) and their Research Team, for an approved research purpose. Applicants must first obtain approval from the ARCHIMEDES Data Access Committee (DAC) and enter into a [[data access agreement]]. 
+➡️ Data are exclusively made available to Principal Investigators (PIs) and their Research Team, for an approved research purpose. Applicants must first obtain approval from the ARCHIMEDES Data Access Committee (DAC) and enter into a [[Data Access Agreement]](DAA). 
 
 ℹ️: **DARs can only be submitted by Principal Investigators (PI)**
 
