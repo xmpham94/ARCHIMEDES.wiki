@@ -26,6 +26,7 @@ To access data, the PI’s organization must complete one of the following:
   - Authorized PIs can then submit Data Access Requests (DARs).  
   
 💡**Tip**: If an I-DAA is not yet in place, we will work with your institution to establish one. In the meantime, you may submit a Data Access Request (DAR) with a single-use DAA.
+
 ---
 
 ### ➡️ Submitting a Data Access Request (DAR)
