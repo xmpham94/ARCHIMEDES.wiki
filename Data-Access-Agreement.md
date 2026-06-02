@@ -23,8 +23,9 @@ To access data, the PI’s organization must complete one of the following:
 ### ➡️ Setting up access
 - Once the I-DAA is in place and the PI has an account:
   - The Institutional Signing Official can **grant permissions** to specific PIs.
-  - Authorized PIs can then submit Data Access Requests (DARs).
-
+  - Authorized PIs can then submit Data Access Requests (DARs).  
+  
+💡**Tip**: If an I-DAA is not yet in place, we will work with your institution to establish one. In the meantime, you may submit a Data Access Request (DAR) with a single-use DAA.
 ---
 
 ### ➡️ Submitting a Data Access Request (DAR)
