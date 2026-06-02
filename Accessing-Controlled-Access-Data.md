@@ -14,4 +14,5 @@ Controlled Access data in ARCHIMEDES is available to Data Users and their author
 ➡️ OHIRC and McGill may suspend or revoke access if a Data User does not follow the conditions of data use.  
 ➡️ The University of Ottawa (uOttawa), OHIRC, and McGill may also discontinue access to ARCHIMEDES if resources are no longer available to support the platform.
 
-➡️ ⚠️ The PI’s organization must enter into an **Institutional Data Access Agreement** (I-DAA) or the PI may initiate a **Data Access Agreement** (DAA) for a single data access request with OHIRC. These agreements enable data access and confirm appropriate use of the data. See the [[Data Access Agreement]] section for the full step-by-step guide.
+➡️ ⚠️ The PI’s organization must enter into an **Institutional Data Access Agreement** (I-DAA) or the PI may initiate a **Data Access Agreement** (DAA) for a single data access request with OHIRC. These agreements enable data access and confirm appropriate use of the data.  
+See the [[Data Access Agreement]] section for the full step-by-step guide.
