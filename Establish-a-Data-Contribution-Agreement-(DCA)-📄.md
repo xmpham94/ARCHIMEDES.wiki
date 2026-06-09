@@ -3,6 +3,6 @@ If your organization does not yet have a DCA, the ARCHIMEDES team will work with
 
 ⚠️ **No account creation or data submission can occur before the DCA is agreed to.**
 
-#### ➡️ 1.1.1. [[ DCA (Data Contribution Agreement)]]
+#### ➡️ 1.1.1. [[ Data Contribution Agreement(DCA)]]
 
 #### ➡️ 1.1.2. [[ Data Access Committee (DAC) and Data Access Compliance Office (DACO)]]
