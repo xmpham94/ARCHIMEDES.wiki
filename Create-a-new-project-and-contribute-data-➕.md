@@ -1,4 +1,4 @@
-Once your account creation is approved, you can now start the process to create a new project.
+Once your account creation is approved, you can start the process to create a new project.
 
 There are 2 types of data that can be contributed on ARCHIMEDES: 
 
